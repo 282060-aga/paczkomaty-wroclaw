@@ -1,0 +1,656 @@
+name,typ,status,lon,lat,location_type,location_247,street,building,post_code,opening_hours
+POP-WRO103,punkt,Operating,17.03539,51.10205,Indoor,False,Kościuszki,49,50-011,PN-PT 09-19 SB 09-17
+POP-WRO114,punkt,Operating,17.10949,51.10288,Indoor,False,Piotra Norblina,36,51-664,PN-PT 10-18 SB 10-14
+POP-WRO120,punkt,Operating,16.97116,51.12626,Indoor,False,Bulwar Ikara,17,54-130,PN-PT 09-18 SB 09-13
+POP-WRO124,punkt,Operating,17.04073,51.10204,Indoor,False,Kniaziewicza,5A,50-454,PN-PT 10-18
+POP-WRO128,punkt,Operating,17.05969,51.05091,Indoor,False,Buforowa,100,52-131,PN-PT 10-18
+POP-WRO134,punkt,Operating,16.95694,51.07786,Indoor,False,Balzaka,95 A,52-437,PN-PT 07-20 SB-ND 07-19
+POP-WRO144,punkt,Operating,16.87299,51.12043,Indoor,False,Jerzmanowska,102,54-530,PN-SB 06-21 ND 10-16
+POP-WRO145,punkt,Operating,17.0478,51.07735,Indoor,False,Świeradowska,70,50-559,PN-PT 09-18 SB 09-13
+POP-WRO147,punkt,Operating,17.01664,51.10619,Indoor,False,Tęczowa,25,53-601,PN-PT 10-18 SB 10-14
+POP-WRO148,punkt,Operating,16.95083,51.09961,Indoor,False,Trawowa,55A,54-614,PN-PT 08-18 SB 08-15
+POP-WRO159,punkt,Operating,17.1092,51.10155,Indoor,False,Olszewskiego,128,51-644,PN-PT 06-20 SB 08-16
+POP-WRO162,punkt,Operating,17.02137,51.11715,Indoor,False,Dmowskiego,5,50-203,PN-PT 08-20 SB 10-14
+POP-WRO165,punkt,Operating,17.00619,51.11184,Indoor,False,Braniborska,84,53-680,PN-ND 08-18
+POP-WRO173,punkt,Operating,17.04013,51.12044,Indoor,False,Jedności Narodowej,84,50-261,PN-PT 10-18
+POP-WRO174,punkt,Operating,17.13204,51.14488,Indoor,False,Inflancka,4,51-354,PN-PT 08-18 SB 09-15
+POP-WRO178,punkt,Operating,17.05202,51.10131,Indoor,False,Prądzyńskiego,4,50-434,PN-PT 10-18 SB 10-15
+POP-WRO180,punkt,Operating,17.0171,51.11283,Indoor,False,Legnicka,21,53-671,PN-PT 09-18 SB 09-14
+POP-WRO183,punkt,Operating,17.11389,51.14674,Indoor,False,Krzywoustego,319A,51-310,PN-SB 08-23
+POP-WRO184,punkt,Operating,17.07238,51.14625,Indoor,False,Wojaczka,1,51-169,PN-SB 10-22
+POP-WRO187,punkt,Operating,16.97159,51.12617,Indoor,False,Bulwar Ikara,17,54-130,PN-SB 08-23
+POP-WRO189,punkt,Operating,17.11182,51.10554,Indoor,False,Bacciarellego,8A,51-649,PN-SB 08-23
+POP-WRO194,punkt,Operating,16.98789,51.1247,Indoor,False,Legnicka,57J,54-203,PN-SB 10-22
+POP-WRO196,punkt,Operating,16.98879,51.12936,Indoor,False,Popowicka,97,54-236,PN-SB 10-22
+POP-WRO197,punkt,Operating,17.12182,51.11266,Indoor,False,Magellana,24A,51-505,PN-SB 10-22
+POP-WRO199,punkt,Operating,17.04956,51.11964,Indoor,False,Prusa,21,50-319,PN-SB 09-22
+POP-WRO202,punkt,Operating,16.98411,51.0637,Indoor,False,Wałbrzyska,3 B,53-235,PN-SB 09-23
+POP-WRO204,punkt,Operating,17.01233,51.08714,Indoor,False,Powstańców Śląskich,139,53-317,PN-SB 09-22
+POP-WRO206,punkt,Operating,17.05142,51.10276,Indoor,False,Traugutta,78B,50-418,PN-SB 07-22
+POP-WRO209,punkt,Operating,17.05332,51.1005,Indoor,False,Traugutta,107,50-419,PN-SB 07-22
+POP-WRO210,punkt,Operating,17.03065,51.12147,Indoor,False,Pomorska,44B,50-219,PN-SB 08-22
+POP-WRO211,punkt,Operating,17.05308,51.09842,Indoor,False,Więckowskiego,16,50-431,PN-SB 07-22
+POP-WRO212,punkt,Operating,17.008,51.09979,Indoor,False,Pereca,12,53-444,PN-SB 08-23
+POP-WRO216,punkt,Operating,17.04963,51.12397,Indoor,False,Żeromskiego,53,50-312,PN-SB 09-22
+POP-WRO218,punkt,Operating,17.0403,51.09196,Indoor,False,Gajowa,25,50-520,PN-SB 09-22
+POP-WRO219,punkt,Operating,17.03522,51.1002,Indoor,False,Piłsudskiego,96,50-017,PN-SB 08-23
+POP-WRO224,punkt,Operating,17.00106,51.10011,Indoor,False,Stalowa,63,53-440,PN-SB 08-23
+POP-WRO233,punkt,Operating,17.03289,51.05697,Indoor,False,Grota Roweckigo,114 B,52-232,PN-SB 10-23
+POP-WRO235,punkt,Operating,17.05299,51.05762,Indoor,False,Stanisława Drabika,54,52-131,PN-SB 10-22
+POP-WRO239,punkt,Operating,17.10227,51.10173,Indoor,False,Olszewskiego,71,51-642,PN-PT 09-18 SB 10-15
+POP-WRO242,punkt,Operating,17.03902,51.12307,Indoor,False,Słowiańska,1,50-235,PN-PT 08-18 SB 08-15
+POP-WRO243,punkt,Operating,17.14967,51.14456,Indoor,False,Kiełczowska,191,51-315,PN-PT 08-19 SB 08-16
+POP-WRO245,punkt,Operating,16.98749,51.12652,Indoor,False,Wejherowska,47,54-239,PN-PT 09-17
+POP-WRO253,punkt,Operating,16.96158,51.13904,Indoor,False,Pilczycka,55B,54-150,PN-PT 08-17
+POP-WRO261,punkt,Operating,17.02863,51.11004,Indoor,False,Ruska,2,50-079,PN-PT 10-18
+POP-WRO262,punkt,Operating,17.02423,51.11667,Indoor,False,Jagiełły,5A,50-201,PN-SB 09-22
+POP-WRO267,punkt,Operating,17.0486,51.10115,Indoor,False,Komuny Paryskiej,62/64,50-452,PN-SB 07-22
+POP-WRO272,punkt,Operating,17.03537,51.1005,Indoor,False,Rejtana,8/1D,50-015,PN-PT 10-18 SB 10-15
+POP-WRO277,punkt,Operating,17.05549,51.11456,Indoor,False,Ładna,25 LOK. 1,50-353,PN-PT 06-18 SB 06-14
+POP-WRO281,punkt,Operating,16.9637,51.07812,Indoor,False,Solskiego,6,52-416,PN-SB 10-23
+POP-WRO282,punkt,Operating,17.0928,51.1069,Indoor,False,Partyzantów,1,51-672,PN-PT 10-18 SB 10-15
+POP-WRO285,punkt,Operating,17.05142,51.10305,Indoor,False,Traugutta,73,50-417,PN-SB 07-21
+POP-WRO287,punkt,Operating,17.10662,51.1072,Indoor,False,Monte Cassino,68,51-681,PN-PT 10-18 SB 10-15
+POP-WRO291,punkt,Operating,16.98774,51.07789,Indoor,False,Racławicka,109A/U5,53-149,PN-SB 10-23
+POP-WRO295,punkt,Operating,17.03143,51.11762,Indoor,False,Pomorska,8,50-218,PN-PT 07-19 SB 09-16
+POP-WRO296,punkt,Operating,17.01593,51.09148,Indoor,False,Zaporoska,70,53-416,PN-PT 07-18 SB 08-14
+POP-WRO297,punkt,Operating,16.99793,51.17596,Indoor,False,Cynamonowa,13/U4,51-180,PN-PT 10-18 SB 10-15
+POP-WRO299,punkt,Operating,17.1266,51.14294,Indoor,False,Litewska,16 U-E,51-354,PN-PT 10-18 SB 10-14
+POP-WRO301,punkt,Operating,16.89232,51.13909,Indoor,False,Małopolska,36A/2,54-032,PN-PT 10-18
+POP-WRO302,punkt,Operating,16.92921,51.13653,Indoor,False,Al. Architektów,14 A,54-115,PN-SB 09-22
+POP-WRO304,punkt,Operating,16.86265,51.15344,Indoor,False,Dolnobrzeska,46F/LU2,54-072,PN-PT 10-18 SB 09-15
+POP-WRO306,punkt,Operating,17.0086,51.08815,Indoor,False,Słowicza,17,53-320,PN-PT 08-18 SB 08-14
+POP-WRO307,punkt,Operating,17.04066,51.08882,Indoor,False,Gajowa,47,50-520,PN-PT 09-19 SB 10-15
+POP-WRO308,punkt,Operating,17.06247,51.13251,Indoor,False,Boya Żeleńskiego,71C,51-162,PN-PT 10-18
+POP-WRO309,punkt,Operating,16.98843,51.07843,Indoor,False,Rusznikarska,1C,53-206,PN-PT 07-20 SB 09-16
+POP-WRO47,punkt,Operating,17.07546,51.08253,Indoor,False,Krakowska,141/155,50-428,PN-PT 10-18
+POP-WRP95,punkt,Operating,17.02068,51.09462,Indoor,False,Powstańców Śląskich,95,53-332,PN-SB 09-22
+WRO01APP,paczkomat,Operating,17.01551,51.17714,Outdoor,True,Kominiarska,97,51-180,24/7
+WRO01BAPP,paczkomat,Operating,16.99722,51.16945,Outdoor,True,Pełczyńska,63,51-180,24/7
+WRO01F,paczkomat,Operating,17.12698,51.15118,Outdoor,True,Bierutowska,57-59,51-317,24/7
+WRO01H,paczkomat,Operating,17.00039,51.09972,Indoor,True,Grabiszyńska,141,53-437,24/7
+WRO01HO,paczkomat,Operating,17.04064,51.1123,Indoor,False,Piaskowa,17,50-158,PN-SB 08-18:30
+WRO01M,paczkomat,Operating,17.0596,51.0828,Outdoor,True,Armii Krajowej,49,50-541,24/7
+WRO02A,paczkomat,Operating,17.02101,51.07949,Outdoor,True,Ślężna,144,53-111,24/7
+WRO02APP,paczkomat,Operating,16.96088,51.12277,Outdoor,True,Bystrzycka,91,54-129,24/7
+WRO02B,paczkomat,Operating,17.07807,51.13063,Outdoor,True,Toruńska,73,51-414,24/7
+WRO02H,paczkomat,Operating,17.0242,51.11204,Indoor,True,Wszystkich Świętych,13,50-136,24/7
+WRO02HO,paczkomat,Operating,17.01903,51.09392,Indoor,False,Powstańców Śląskich,96,53-332,PN-SB 09-21
+WRO02HP,paczkomat,Operating,17.05308,51.09842,Indoor,False,Więckowskiego,16,50-431,PN-SB 07-22
+WRO02L,paczkomat,Operating,17.08227,51.13825,Outdoor,True,Brucknera,53-55,51-411,24/7
+WRO02N,paczkomat,Operating,16.95811,51.1406,Outdoor,True,Pilczycka,140,54-150,24/7
+WRO02NG,paczkomat,Operating,16.90555,51.16094,Outdoor,True,Główna,69,54-061,24/7
+WRO03A,paczkomat,Operating,17.02821,51.1387,Outdoor,True,Obornicka,64,51-114,24/7
+WRO03APP,paczkomat,Operating,17.12619,51.16386,Outdoor,True,Okulickiego,29,51-216,24/7
+WRO03B,paczkomat,Operating,16.99374,51.06093,Outdoor,True,al. Karkonoska,63,53-015,24/7
+WRO03BAPP,paczkomat,Operating,16.87537,51.11946,Outdoor,True,Gałowska,8D,54-530,24/7
+WRO03H,paczkomat,Operating,17.00063,51.11846,Indoor,True,Słubicka,20,53-615,24/7
+WRO03L,paczkomat,Operating,17.03228,51.14412,Outdoor,True,Żmigrodzka,105/117,51-130,24/7
+WRO04A,paczkomat,Operating,17.00402,51.08542,Outdoor,True,Gajowicka,177,53-150,24/7
+WRO04APP,paczkomat,Operating,16.97967,51.13796,Outdoor,True,Celtycka,5,54-153,24/7
+WRO04BAPP,paczkomat,Operating,16.98674,51.07729,Outdoor,True,Wichrowa,4B,53-027,24/7
+WRO04H,paczkomat,Operating,17.04807,51.1239,Indoor,True,Nowowiejska,26,50-314,24/7
+WRO04HO,paczkomat,Operating,16.98921,51.11853,Indoor,False,Legnicka,58,54-204,PN-ND 07-24
+WRO04HP,paczkomat,Operating,17.008,51.09979,Indoor,False,Pereca,12,53-444,PN-SB 08-23
+WRO04L,paczkomat,Operating,16.95821,51.11336,Outdoor,True,Gubińska,6,54-434,24/7
+WRO04M,paczkomat,Operating,17.05384,51.08195,Outdoor,False,al. Armii Krajowej,47,50-541,PN-PT 06-19:30
+WRO04N,paczkomat,Operating,17.03755,51.13039,Outdoor,True,Trzebnicka,39,50-231,24/7
+WRO05A,paczkomat,Operating,17.00793,51.08237,Outdoor,True,Sokola,49,53-150,24/7
+WRO05APP,paczkomat,Operating,16.9593,51.111,Outdoor,True,Strzegomska,206,54-432,24/7
+WRO05B,paczkomat,Operating,16.98787,51.14388,Outdoor,True,Osobowicka,133,51-004,24/7
+WRO05BAPP,paczkomat,Operating,17.04262,51.11779,Outdoor,True,Bema,7,50-240,24/7
+WRO05H,paczkomat,Operating,17.03405,51.11763,Indoor,True,Śrutowa,6,50-257,24/7
+WRO05HO,paczkomat,Operating,17.03153,51.1037,Indoor,False,Świdnicka,40,50-024,PN-SB 09-21
+WRO05M,paczkomat,Operating,16.98589,51.12194,Outdoor,True,Małopanewska,13,54-217,24/7
+WRO05N,paczkomat,Operating,17.03131,51.09265,Outdoor,True,Sieradzka,7,53-302,24/7
+WRO06A,paczkomat,Operating,17.13341,51.14621,Outdoor,True,Kiełczowska,64c,51-315,24/7
+WRO06APP,paczkomat,Operating,17.06192,51.11096,Outdoor,True,Plac Grunwaldzki,23,50-365,24/7
+WRO06B,paczkomat,Operating,17.03302,51.12898,Outdoor,True,Kraszewskiego,21,50-229,24/7
+WRO06BAPP,paczkomat,Operating,17.05932,51.13843,Outdoor,True,Kasprowicza,111a,51-146,24/7
+WRO06H,paczkomat,Operating,17.05547,51.06052,Indoor,True,Buforowa,49,52-131,24/7
+WRO06HO,paczkomat,Operating,17.04041,51.108,Indoor,False,Plac Dominikański,3,50-159,PN-SB 07-22 ND 09-21
+WRO06HP,paczkomat,Operating,17.05504,51.11196,Indoor,False,Benedykta Polaka,14,50-379,PN-SB 09-22
+WRO06IM,paczkomat,Operating,17.04624,51.08221,Outdoor,True,Krynicka,4a,50-555,24/7
+WRO06L,paczkomat,Operating,17.03609,51.08526,Outdoor,True,Borowska,114,50-566,24/7
+WRO06M,paczkomat,Operating,16.943,51.1497,Outdoor,True,Fromborska,47,54-111,24/7
+WRO06N,paczkomat,Operating,17.02832,51.09488,Outdoor,True,Komandorska,66,53-343,24/7
+WRO07A,paczkomat,Operating,17.06306,51.09193,Outdoor,True,Krakowska,70/80,50-426,24/7
+WRO07APP,paczkomat,Operating,17.06335,51.11412,Outdoor,True,Grunwaldzka,59,50-366,24/7
+WRO07BAPP,paczkomat,Operating,17.02303,51.08029,Outdoor,True,Ślężna,130-134,53-111,24/7
+WRO07H,paczkomat,Operating,17.01494,51.05885,Indoor,True,Pigwowa,2,53-006,24/7
+WRO07HO,paczkomat,Operating,16.95774,51.13323,Indoor,False,Szklarska,28,54-138,PN-PT 07-21 SB 07-17
+WRO07HP,paczkomat,Operating,16.9797,51.13748,Indoor,False,Dziadoszańska,50,54-153,PN-SB 08-23
+WRO07L,paczkomat,Operating,17.0447,51.08505,Outdoor,True,Widna,17,50-543,24/7
+WRO07M,paczkomat,Operating,16.94649,51.1043,Outdoor,True,Mińska,58A,54-610,24/7
+WRO08A,paczkomat,Operating,16.979,51.0939,Outdoor,True,Grabiszyńska,266,53-501,24/7
+WRO08APP,paczkomat,Operating,16.96295,51.11182,Outdoor,True,Ukraińska,8,54-401,24/7
+WRO08BAPP,paczkomat,Operating,16.95171,51.13641,Outdoor,True,Lotnicza,139,54-132,24/7
+WRO08H,paczkomat,Operating,17.05606,51.09809,Indoor,True,Traugutta,132,50-438,24/7
+WRO08HP,paczkomat,Operating,17.07238,51.14625,Indoor,False,Wojaczka,1/1B,51-169,PN-SB 10-23
+WRO08L,paczkomat,Operating,17.04642,51.08221,Outdoor,True,Krynicka,4,50-555,24/7
+WRO08N,paczkomat,Operating,16.96273,51.14021,Outdoor,True,Sielska,3,54-144,24/7
+WRO09A,paczkomat,Operating,17.01523,51.11017,Outdoor,True,Braniborska,14,53-680,24/7
+WRO09APP,paczkomat,Operating,17.03326,51.06582,Outdoor,True,Skibowa,3,52-230,24/7
+WRO09B,paczkomat,Operating,17.12537,51.16285,Outdoor,True,Okulickiego,19,51-212,24/7
+WRO09BAPP,paczkomat,Operating,16.99244,51.07195,Outdoor,True,Poranna,48,53-025,24/7
+WRO09H,paczkomat,Operating,17.0451,51.07863,Indoor,True,Orzechowa,108,50-540,24/7
+WRO09HP,paczkomat,Operating,17.05299,51.05762,Indoor,False,Stanisława Drabika,54,52-131,PN-CZ 10-23 PT-SB 10-23:30
+WRO09M,paczkomat,Operating,17.13844,51.10914,Outdoor,True,Strachocińska,53,51-511,24/7
+WRO09N,paczkomat,Operating,17.03271,51.06235,Outdoor,True,Grota-Roweckiego,76,52-232,24/7
+WRO100M,paczkomat,Operating,17.02448,51.09161,Outdoor,True,Wielka,59,53-338,24/7
+WRO101M,paczkomat,Operating,16.95729,51.1364,Outdoor,True,Górnicza,48,54-150,24/7
+WRO103M,paczkomat,Operating,16.974,51.0594,Outdoor,True,Czekoladowa,58A,52-326,24/7
+WRO104M,paczkomat,Operating,16.9708,51.0728,Outdoor,True,Morelowskiego,18,52-429,24/7
+WRO105M,paczkomat,Operating,17.03805,51.10623,Outdoor,True,Skargi,3,50-082,24/7
+WRO106M,paczkomat,Operating,17.03374,51.07135,Outdoor,True,Borowska,272,50-558,24/7
+WRO107M,paczkomat,Operating,17.12853,51.14336,Outdoor,True,Poleska,48,51-354,24/7
+WRO108M,paczkomat,Operating,17.15755,51.10242,Outdoor,True,Strachocińska,180,51-518,24/7
+WRO109M,paczkomat,Operating,16.98121,51.1128,Outdoor,True,Fabryczna,29-31,53-609,24/7
+WRO10APP,paczkomat,Operating,17.03947,51.08967,Outdoor,True,Przestrzenna,32,50-533,24/7
+WRO10B,paczkomat,Operating,16.9997,51.08927,Outdoor,True,al. Hallera,52,53-324,24/7
+WRO10BAPP,paczkomat,Operating,16.84812,51.13244,Outdoor,True,Miodowa,107,54-007,24/7
+WRO10H,paczkomat,Operating,16.96961,51.10624,Indoor,True,Klecińska,138,54-412,24/7
+WRO10HP,paczkomat,Operating,17.04091,51.10092,Indoor,False,Kościuszki,83-89/U6,50-442,PN-SB 07-22
+WRO10L,paczkomat,Operating,17.04597,51.08545,Outdoor,True,Kamienna,145,50-545,24/7
+WRO10M,paczkomat,Operating,16.95607,51.08132,Outdoor,True,Awicenny,47,52-405,24/7
+WRO10N,paczkomat,Operating,16.94066,51.15113,Outdoor,True,Mrągowska,4,54-107,24/7
+WRO110M,paczkomat,Operating,17.08581,51.07435,Outdoor,True,Górnośląska,2B,52-019,24/7
+WRO111M,paczkomat,Operating,16.9976,51.07233,Outdoor,True,Wietrzna,10,53-024,24/7
+WRO112M,paczkomat,Operating,17.00747,51.0692,Outdoor,True,Wyścigowa,35,53-011,24/7
+WRO113M,paczkomat,Operating,17.0047,51.0696,Outdoor,True,Karkonoska,31,53-015,24/7
+WRO114M,paczkomat,Operating,16.8859,51.1411,Outdoor,True,Wielkopolska,19-21,54-027,24/7
+WRO115M,paczkomat,Operating,17.056,51.0688,Outdoor,True,Buforowa,5/9,52-131,24/7
+WRO117M,paczkomat,Operating,16.9164,51.1211,Outdoor,True,Rumiankowa,74,54-512,24/7
+WRO118M,paczkomat,Operating,17.04112,51.07288,Outdoor,True,Strońska,22,50-538,24/7
+WRO11A,paczkomat,Operating,17.00621,51.11164,Outdoor,True,Braniborska,84,53-680,24/7
+WRO11B,paczkomat,Operating,17.0862,51.075,Outdoor,True,Tarnogórska,1,52-021,24/7
+WRO11BAPP,paczkomat,Operating,16.99401,51.17461,Outdoor,True,Tymiankowa,b/n,51-180,24/7
+WRO11H,paczkomat,Operating,17.05115,51.12412,Indoor,True,Barlickiego,42,50-313,24/7
+WRO11HP,paczkomat,Operating,17.04956,51.11964,Indoor,False,Bolesława Prusa,21,50-319,PN-SB 09-22
+WRO11M,paczkomat,Operating,17.01304,51.08593,Outdoor,True,Aleja Wiśniowa,3,53-137,24/7
+WRO11N,paczkomat,Operating,17.03178,51.05219,Outdoor,True,Grota-Roweckiego,168,52-214,24/7
+WRO121M,paczkomat,Operating,17.00876,51.08214,Outdoor,True,Powstańców Śląskich,185,53-138,24/7
+WRO122M,paczkomat,Operating,17.03996,51.10892,Outdoor,True,Pl. Dominikański,1,50-159,24/7
+WRO123M,paczkomat,Operating,17.03233,51.1166,Outdoor,True,Cybulskiego,7,50-206,24/7
+WRO124M,paczkomat,Operating,17.13711,51.15935,Outdoor,True,Zatorska,43,51-215,24/7
+WRO125M,paczkomat,Operating,17.03754,51.07333,Outdoor,True,Wandy Rutkiewicz,34,50-561,24/7
+WRO126M,paczkomat,Operating,17.07848,51.13747,Outdoor,True,Grudziądzka,103,51-165,24/7
+WRO127M,paczkomat,Operating,17.03062,51.14088,Outdoor,True,Zaułek Rogoziński,11A,51-116,24/7
+WRO128M,paczkomat,Operating,17.03752,51.09117,Outdoor,True,Łódzka,19,50-523,24/7
+WRO12APP,paczkomat,Operating,16.8904,51.1385,Outdoor,True,Rzeszowska,9,54-030,24/7
+WRO12B,paczkomat,Operating,17.13509,51.14592,Outdoor,True,Kiełczowska,70,51-315,24/7
+WRO12BAPP,paczkomat,Operating,16.99879,51.06937,Outdoor,True,Krzycka,b/n,53-030,24/7
+WRO12H,paczkomat,Operating,16.92767,51.15206,Indoor,True,Suwalska,2A,54-104,24/7
+WRO12HP,paczkomat,Operating,16.98411,51.0637,Indoor,False,Wałbrzyska,3B,52-314,PN-SB 08-23
+WRO12M,paczkomat,Operating,16.96516,51.04832,Outdoor,True,Czekoladowa,24,55-040,24/7
+WRO130M,paczkomat,Operating,17.03207,51.11684,Outdoor,True,Pomorska,9,50-216,24/7
+WRO131M,paczkomat,Operating,17.01986,51.0982,Outdoor,True,Zielińskiego,59,53-533,24/7
+WRO132M,paczkomat,Operating,17.02543,51.16905,Outdoor,True,Sułowska,11A,51-180,24/7
+WRO133M,paczkomat,Operating,17.00702,51.16071,Outdoor,True,Pełczyńska,5/7,51-180,24/7
+WRO136M,paczkomat,Operating,16.9434,51.1021,Outdoor,True,Mińska,36,54-610,24/7
+WRO137M,paczkomat,Operating,16.90838,51.16078,Outdoor,True,Łomnicka,12,54-061,24/7
+WRO138M,paczkomat,Operating,17.00763,51.08472,Outdoor,True,Jastrzębia,14,53-148,24/7
+WRO139M,paczkomat,Operating,17.0391,51.07635,Outdoor,True,Czerniawska,3,50-576,24/7
+WRO13APP,paczkomat,Operating,17.02683,51.15304,Outdoor,True,Paprotna,8,51-117,24/7
+WRO13B,paczkomat,Operating,17.10238,51.16606,Outdoor,True,Starodębowa,44,51-251,24/7
+WRO13BAPP,paczkomat,Operating,17.00884,51.05678,Outdoor,True,Zwycięska,44-54,53-033,24/7
+WRO13H,paczkomat,Operating,17.04363,51.06196,Indoor,True,Klasztorna,60,52-234,24/7
+WRO13HP,paczkomat,Operating,17.03289,51.05697,Indoor,False,Grota Roweckiego,114B,52-232,PN-SB 10-23
+WRO13M,paczkomat,Operating,17.13076,51.16283,Outdoor,True,Stoczniowa,12A,51-218,24/7
+WRO13N,paczkomat,Operating,17.13376,51.15957,Outdoor,True,Oleska,5,51-200,24/7
+WRO140M,paczkomat,Operating,17.11311,51.14582,Outdoor,True,Tylna,14,51-313,24/7
+WRO141M,paczkomat,Operating,17.04254,51.15497,Outdoor,True,Kamieńskiego,200,51-126,24/7
+WRO142M,paczkomat,Operating,17.07733,51.06583,Outdoor,True,Da Vinci,10A,52-112,24/7
+WRO143M,paczkomat,Operating,16.89407,51.15474,Outdoor,True,Rodzynkowa,2,54-054,24/7
+WRO144M,paczkomat,Operating,17.03265,51.14062,Outdoor,True,Żmigrodzka,75,51-130,24/7
+WRO145M,paczkomat,Operating,16.8764,51.1463,Outdoor,True,Jeleniogórska,14,54-056,24/7
+WRO147M,paczkomat,Operating,16.9408,51.1511,Outdoor,True,Mrągowska,4,54-107,24/7
+WRO148M,paczkomat,Operating,17.0766,51.1507,Outdoor,True,Sołtysowicka,62a,51-168,24/7
+WRO149M,paczkomat,Operating,16.9825,51.0669,Outdoor,True,Dożynkowa,9,52-311,24/7
+WRO14BAPP,paczkomat,Operating,16.96493,51.13832,Outdoor,True,Dokerska,2,54-142,24/7
+WRO14H,paczkomat,Operating,17.04507,51.12272,Indoor,True,Kluczborska,5,50-323,24/7
+WRO14HP,paczkomat,Operating,16.97825,51.0943,Indoor,False,Grabiszyńska,287,53-236,PN-CZ 10-23 PT 10-23:59 SB 10-23:30
+WRO14L,paczkomat,Operating,17.06256,51.13195,Outdoor,True,Kromera,16,51-163,24/7
+WRO14M,paczkomat,Operating,16.97541,51.12138,Outdoor,True,Na ostatnim groszu,98A,54-207,24/7
+WRO14N,paczkomat,Operating,16.92255,51.15725,Outdoor,True,Królewiecka,68,54-117,24/7
+WRO151M,paczkomat,Operating,16.97737,51.13762,Outdoor,True,Pałucka,65,54-153,24/7
+WRO152M,paczkomat,Operating,17.12887,51.11586,Outdoor,True,Miłoszycka,11a,51-502,24/7
+WRO153M,paczkomat,Operating,17.03124,51.1007,Outdoor,True,Piłsudskiego,69/73,50-019,24/7
+WRO154M,paczkomat,Operating,17.05777,51.1159,Outdoor,True,Sienkiewicza,75,50-337,24/7
+WRO155M,paczkomat,Operating,17.05806,51.11689,Outdoor,True,Reja,36,50-338,24/7
+WRO156M,paczkomat,Operating,16.9983,51.16603,Outdoor,True,Pełczyńska,40,51-180,24/7
+WRO157M,paczkomat,Operating,17.12042,51.11359,Outdoor,True,Swojczycka,76,51-502,24/7
+WRO158M,paczkomat,Operating,17.02364,51.04877,Outdoor,True,Nefrytowa,44,52-215,24/7
+WRO159M,paczkomat,Operating,16.99424,51.11581,Outdoor,True,Jaworska,11-13,53-612,24/7
+WRO15A,paczkomat,Operating,17.02416,51.10064,Outdoor,True,Swobodna,37,50-088,24/7
+WRO15APP,paczkomat,Operating,16.99464,51.11357,Outdoor,True,Strzegomska,42AC,53-611,24/7
+WRO15BAPP,paczkomat,Operating,16.9921,51.09268,Outdoor,True,Plac Bzowy,1,53-224,24/7
+WRO15H,paczkomat,Operating,17.0305,51.14404,Indoor,True,Młynarska,2-4,51-116,24/7
+WRO15HP,paczkomat,Operating,17.11389,51.14674,Indoor,False,Krzywoustego,319A,51-310,PN-SB 08-23
+WRO15L,paczkomat,Operating,16.98793,51.1228,Outdoor,True,Małopanewska,2,54-212,24/7
+WRO15M,paczkomat,Operating,16.98934,51.12848,Outdoor,True,Popowicka,134A,54-238,24/7
+WRO160M,paczkomat,Operating,17.01929,51.09801,Outdoor,True,Zielińskiego,61,53-533,24/7
+WRO161M,paczkomat,Operating,16.9761,51.1256,Outdoor,True,Na Ostatnim Groszu,3,54-207,24/7
+WRO162M,paczkomat,Operating,16.94904,51.11581,Outdoor,True,Zemska,44B,54-438,24/7
+WRO163M,paczkomat,Operating,16.95074,51.11903,Outdoor,True,Rogowska,62A,54-440,24/7
+WRO165M,paczkomat,Operating,17.03256,51.13831,Outdoor,True,Bałtycka,1,51-120,24/7
+WRO166M,paczkomat,Operating,17.06862,51.08038,Outdoor,True,Międzyleska,6b,50-514,24/7
+WRO167M,paczkomat,Operating,16.99491,51.09887,Outdoor,True,Grabiszyńska,167,53-439,24/7
+WRO168M,paczkomat,Operating,17.03043,51.05033,Outdoor,True,Kurpiów,4,52-214,24/7
+WRO169M,paczkomat,Operating,17.03828,51.10263,Outdoor,True,Podwale,62,50-010,24/7
+WRO16APP,paczkomat,Operating,16.96702,51.13942,Outdoor,True,Dokerska,5,54-142,24/7
+WRO16H,paczkomat,Operating,17.05188,51.05577,Indoor,True,Beaty Artemskiej,9,52-234,24/7
+WRO16HP,paczkomat,Operating,17.04963,51.12397,Indoor,False,Żeromskiego,53,50-312,PN-SB 10-23
+WRO16L,paczkomat,Operating,16.95049,51.09737,Outdoor,True,Krzemieniecka,125,54-613,24/7
+WRO16N,paczkomat,Operating,16.95871,51.07829,Outdoor,True,Wiejska,b/n,52-437,24/7
+WRO170M,paczkomat,Operating,17.12002,51.11292,Outdoor,True,Swojczycka,69,51-501,24/7
+WRO171M,paczkomat,Operating,17.05899,51.05105,Outdoor,True,Buforowa,100,52-131,24/7
+WRO173M,paczkomat,Operating,16.86266,51.12056,Outdoor,True,Jarnołtowska,3,54-530,24/7
+WRO174M,paczkomat,Operating,16.89843,51.13561,Outdoor,True,Kamiennogórska,66,54-033,24/7
+WRO175M,paczkomat,Operating,16.97694,51.12535,Outdoor,True,Szybowcowa,2,54-130,24/7
+WRO176M,paczkomat,Operating,17.08674,51.05804,Outdoor,True,Koreańska,2,52-121,24/7
+WRO178M,paczkomat,Operating,16.9521,51.09754,Outdoor,True,Stryjska,2,54-614,24/7
+WRO179M,paczkomat,Operating,16.99598,51.12586,Outdoor,True,Popowicka,28,54-238,24/7
+WRO17APP,paczkomat,Operating,16.97996,51.11174,Outdoor,True,Fabryczna,24,53-609,24/7
+WRO17H,paczkomat,Operating,17.03922,51.12321,Indoor,True,Słowiańska,3,50-235,24/7
+WRO17L,paczkomat,Operating,17.0418,51.08759,Outdoor,True,Wapienna,35,50-518,24/7
+WRO17N,paczkomat,Operating,16.86212,51.15008,Outdoor,True,Krępicka,44,54-018,24/7
+WRO181M,paczkomat,Operating,16.95789,51.11837,Outdoor,True,Rogowska,1,54-440,24/7
+WRO182M,paczkomat,Operating,17.05987,51.11638,Outdoor,True,Sienkiewicza,106a,50-348,24/7
+WRO183M,paczkomat,Operating,17.07243,51.15403,Outdoor,True,Torfowa,22,51-170,24/7
+WRO184M,paczkomat,Operating,17.07814,51.06939,Outdoor,True,Topolowa,5,52-110,24/7
+WRO185M,paczkomat,Operating,17.0404,51.14525,Outdoor,True,Kamieńskiego,64a,51-124,24/7
+WRO186M,paczkomat,Operating,16.95372,51.12791,Outdoor,True,Metalowców,25,54-156,24/7
+WRO187M,paczkomat,Operating,17.01925,51.0525,Outdoor,True,Kutrzeby,53,52-213,24/7
+WRO188M,paczkomat,Operating,16.90449,51.10957,Outdoor,True,Graniczna,133,54-530,24/7
+WRO189M,paczkomat,Operating,17.02392,51.11969,Outdoor,True,Mieszczańska,34,50-201,24/7
+WRO18BAPP,paczkomat,Operating,17.10925,51.17785,Outdoor,True,Ramiszów,b/n,51-217,24/7
+WRO18H,paczkomat,Operating,17.03387,51.12125,Indoor,True,Jagiellończyka,9a,50-252,24/7
+WRO18HP,paczkomat,Operating,17.04631,51.09974,Indoor,False,Kościuszki,122B,50-439,PN-SB 09-22
+WRO18L,paczkomat,Operating,17.00017,51.11809,Outdoor,True,Słubicka,18,53-615,24/7
+WRO18M,paczkomat,Operating,16.97894,51.06423,Outdoor,True,Wałbrzyska,24,52-314,24/7
+WRO18N,paczkomat,Operating,17.10428,51.11428,Outdoor,True,Adama Mickiewicza,98,51-684,24/7
+WRO191M,paczkomat,Operating,17.04662,51.12853,Outdoor,True,Rychtalska,8,50-304,24/7
+WRO192M,paczkomat,Operating,17.03836,51.06601,Outdoor,True,Pawia,25,52-235,24/7
+WRO194M,paczkomat,Operating,16.97642,51.06388,Outdoor,True,Wałbrzyska,41,52-314,24/7
+WRO195M,paczkomat,Operating,17.09096,51.06976,Outdoor,True,Sosnowiecka,1A,52-008,24/7
+WRO196M,paczkomat,Operating,17.00136,51.111,Outdoor,True,Robotnicza,72E,53-608,24/7
+WRO197M,paczkomat,Operating,17.07486,51.08373,Outdoor,True,Krakowska,150,50-429,24/7
+WRO198M,paczkomat,Operating,17.11847,51.15557,Outdoor,True,Komorowskiego,6,51-210,24/7
+WRO199M,paczkomat,Operating,16.91601,51.15768,Outdoor,True,Uciechowska,dz. 34/2,54-061,24/7
+WRO19A,paczkomat,Operating,16.98111,51.1271,Outdoor,True,Legnicka,67,54-205,24/7
+WRO19H,paczkomat,Operating,17.04228,51.1194,Indoor,True,Poniatowskiego,1,50-326,24/7
+WRO19HP,paczkomat,Operating,17.054,51.1293,Indoor,False,Jedności Narodowej,242A,50-302,PN-CZ 10-23 PT-SB 10-23:30
+WRO19L,paczkomat,Operating,17.09383,51.15775,Outdoor,True,Kłokoczycka,177,51-378,24/7
+WRO19M,paczkomat,Operating,17.15892,51.10009,Outdoor,True,Strachocińska,193,51-518,24/7
+WRO200M,paczkomat,Operating,17.00387,51.07461,Outdoor,True,Krzycka,4,53-020,24/7
+WRO201M,paczkomat,Operating,17.04223,51.08141,Outdoor,True,Orzechowa,18,50-567,24/7
+WRO202M,paczkomat,Operating,17.02579,51.13669,Outdoor,True,Chorwacka,31,51-112,24/7
+WRO203M,paczkomat,Operating,17.08412,51.06215,Outdoor,True,Wietnamska,3,52-110,24/7
+WRO204M,paczkomat,Operating,16.89691,51.15416,Outdoor,True,Wojanowska,36,54-063,24/7
+WRO205M,paczkomat,Operating,16.86378,51.15206,Outdoor,True,Dolnobrzeska,44,54-072,24/7
+WRO206M,paczkomat,Operating,16.939,51.1533,Outdoor,True,Maślicka,104,54-107,24/7
+WRO207M,paczkomat,Operating,17.00061,51.07545,Outdoor,True,Wawrzyniaka,23,53-021,24/7
+WRO208M,paczkomat,Operating,17.08137,51.06565,Outdoor,True,Syjamska,4,52-113,24/7
+WRO209M,paczkomat,Operating,17.03328,51.0559,Outdoor,True,Grota-Roweckiego,116,52-232,24/7
+WRO20APP,paczkomat,Operating,16.98504,51.08881,Outdoor,True,Odkrywców,22,53-212,24/7
+WRO20BAPP,paczkomat,Operating,17.06109,51.12651,Outdoor,True,Młodnickiego,12,50-305,24/7
+WRO20H,paczkomat,Operating,17.04847,51.09696,Indoor,True,Madalińskiego,103,50-443,24/7
+WRO20HP,paczkomat,Operating,17.05332,51.1005,Indoor,False,Traugutta,107/1A,50-422,PN-SB 07-22
+WRO20L,paczkomat,Operating,16.96453,51.12761,Outdoor,True,Bajana,24,54-129,24/7
+WRO20M,paczkomat,Operating,17.00941,51.08422,Outdoor,True,Jastrzębia,6,53-148,24/7
+WRO20N,paczkomat,Operating,17.12844,51.14245,Outdoor,True,Poleska,50,51-354,24/7
+WRO210M,paczkomat,Operating,17.01772,51.10627,Outdoor,True,Tęczowa,30,53-603,24/7
+WRO211M,paczkomat,Operating,16.99566,51.12145,Outdoor,True,Niedźwiedzia,1,54-232,24/7
+WRO212M,paczkomat,Operating,16.9659,51.07357,Outdoor,True,Petrażyckiego,66,52-437,24/7
+WRO213M,paczkomat,Operating,16.95188,51.12527,Outdoor,True,Koszalińska,9,54-316,24/7
+WRO215M,paczkomat,Operating,17.04517,51.1189,Outdoor,True,Na Szańcach,15,50-327,24/7
+WRO216M,paczkomat,Operating,17.08176,51.13339,Outdoor,True,Kukułcza,8,51-419,24/7
+WRO218M,paczkomat,Operating,16.98248,51.12325,Outdoor,True,Kwiska,16,54-210,24/7
+WRO219M,paczkomat,Operating,17.04988,51.08353,Outdoor,True,Bardzka,6,50-517,24/7
+WRO21A,paczkomat,Operating,17.01477,51.12138,Outdoor,True,Długa,37,53-633,24/7
+WRO21APP,paczkomat,Operating,17.04585,51.12683,Outdoor,True,Namysłowska,8,50-304,24/7
+WRO21BAPP,paczkomat,Operating,17.065,51.05269,Outdoor,True,Vivaldiego,98,52-129,24/7
+WRO21H,paczkomat,Operating,17.01054,51.05849,Indoor,True,Zwycięska,14cd/b,53-033,24/7
+WRO21M,paczkomat,Operating,16.97353,51.13939,Outdoor,True,Kozanowska,69,54-152,24/7
+WRO21N,paczkomat,Operating,17.00491,51.08331,Outdoor,True,Racławicka,37,53-149,24/7
+WRO220M,paczkomat,Operating,17.13465,51.15651,Outdoor,True,Kasztelańska,21,51-200,24/7
+WRO222M,paczkomat,Operating,17.01566,51.09511,Outdoor,True,Plac Hirszfelda,14M,53-413,24/7
+WRO223M,paczkomat,Operating,17.02674,51.13953,Outdoor,True,Obornicka,72,51-114,24/7
+WRO224M,paczkomat,Operating,16.95919,51.10852,Outdoor,True,Szkocka,52,54-402,24/7
+WRO225M,paczkomat,Operating,17.0375,51.06362,Outdoor,True,Pawia,44,52-235,24/7
+WRO226M,paczkomat,Operating,17.0145,51.11334,Outdoor,True,Legnicka,23/25,53-673,24/7
+WRO227M,paczkomat,Operating,16.86441,51.15291,Outdoor,True,Prężycka,66,54-072,24/7
+WRO228M,paczkomat,Operating,16.96139,51.11474,Outdoor,True,Wojrowicka,2,52-434,24/7
+WRO229M,paczkomat,Operating,17.07086,51.11387,Outdoor,True,Wybrzeże L. Pasteura,18,50-378,24/7
+WRO22A,paczkomat,Operating,17.04674,51.08468,Outdoor,True,Bardzka,1C,50-517,24/7
+WRO22APP,paczkomat,Operating,17.13834,51.13494,Outdoor,True,Szewczenki,58,51-352,24/7
+WRO22BAPP,paczkomat,Operating,17.01834,51.05342,Outdoor,True,Piechoty,12,52-213,24/7
+WRO22H,paczkomat,Operating,17.01305,51.05182,Indoor,True,Kustronia,62,52-213,24/7
+WRO22M,paczkomat,Operating,16.98341,51.09611,Outdoor,True,Grabiszyńska,253,53-241,24/7
+WRO22N,paczkomat,Operating,17.00725,51.08923,Outdoor,True,Gajowicka,138,53-323,24/7
+WRO230M,paczkomat,Operating,16.97521,51.12777,Outdoor,True,Szybowcowa,7,54-130,24/7
+WRO233M,paczkomat,Operating,16.97012,51.13711,Outdoor,True,Modra,34A,54-151,24/7
+WRO234M,paczkomat,Operating,17.09421,51.10866,Outdoor,True,Walerego Sławka,11,52-007,24/7
+WRO235M,paczkomat,Operating,17.00071,51.06112,Outdoor,True,Zwycięska,7,53-033,24/7
+WRO236M,paczkomat,Operating,17.00248,51.1165,Outdoor,True,Głogowska,6,53-621,24/7
+WRO237M,paczkomat,Operating,17.03119,51.12227,Outdoor,True,Świętego Wincentego,1,50-253,24/7
+WRO238M,paczkomat,Operating,17.03928,51.10079,Outdoor,True,Dworcowa,17,50-456,24/7
+WRO239M,paczkomat,Operating,17.03345,51.1355,Outdoor,True,Obornicka,24,51-113,24/7
+WRO23A,paczkomat,Operating,17.04745,51.0775,Outdoor,True,Świeradowska,70,50-559,24/7
+WRO23BAPP,paczkomat,Operating,16.88857,51.11194,Outdoor,True,Rdestowa,11,54-530,24/7
+WRO23H,paczkomat,Operating,17.03922,51.12065,Indoor,True,Pobożnego,8,50-241,24/7
+WRO23HP,paczkomat,Operating,17.03464,51.07173,Indoor,False,Kukuczki,7,50-570,PN-SB 10-23
+WRO23M,paczkomat,Operating,17.13123,51.15794,Outdoor,True,Królewska,25A,51-200,24/7
+WRO23N,paczkomat,Operating,17.01292,51.09266,Outdoor,True,Jantarowa,18,53-330,24/7
+WRO240M,paczkomat,Operating,17.15064,51.10407,Outdoor,True,Włościańska,65,51-514,24/7
+WRO242M,paczkomat,Operating,17.10361,51.13349,Outdoor,True,Kowalska,81A,51-424,24/7
+WRO243M,paczkomat,Operating,16.95876,51.07826,Outdoor,True,Wiejska,b/n,52-437,24/7
+WRO245M,paczkomat,Operating,16.86975,51.14579,Outdoor,True,Średzka,16B,54-017,24/7
+WRO246M,paczkomat,Operating,16.93416,51.0943,Outdoor,True,Jurija Gagarina,110,54-620,24/7
+WRO247M,paczkomat,Operating,17.00939,51.06488,Outdoor,True,Ołtaszyńska,51,52-200,24/7
+WRO248M,paczkomat,Operating,17.10183,51.13432,Outdoor,True,Kowalska,72,51-424,24/7
+WRO249M,paczkomat,Operating,16.94469,51.09544,Outdoor,True,Przedświt,9,54-618,24/7
+WRO24A,paczkomat,Operating,16.96514,51.13026,Outdoor,True,Jerzego Bajana,1,54-129,24/7
+WRO24APP,paczkomat,Operating,17.04479,51.07374,Outdoor,True,Dzierżoniowska,30,50-536,24/7
+WRO24BAPP,paczkomat,Operating,16.96032,51.1418,Outdoor,True,Gwarecka,17B,54-143,24/7
+WRO24H,paczkomat,Operating,17.02627,51.10192,Indoor,True,Piłsudskiego,41,50-032,24/7
+WRO24M,paczkomat,Operating,16.914,51.173,Outdoor,True,Karczemna,1,54-067,24/7
+WRO24N,paczkomat,Operating,16.97772,51.12355,Outdoor,True,Na Ostatnim Groszu,24/26,54-207,24/7
+WRO251M,paczkomat,Operating,17.1249,51.14153,Outdoor,True,Szewczenki,2,51-348,24/7
+WRO252M,paczkomat,Operating,17.03796,51.13576,Outdoor,True,Kasprowicza,1,51-118,24/7
+WRO253M,paczkomat,Operating,16.90286,51.17192,Outdoor,True,Stabłowicka,152,54-066,24/7
+WRO254M,paczkomat,Operating,17.0185,51.05512,Outdoor,True,Zwiadowców,14,52-207,24/7
+WRO255M,paczkomat,Operating,17.04276,51.1491,Outdoor,True,Kamieńskiego,144,51-124,24/7
+WRO256M,paczkomat,Operating,17.14334,51.1064,Outdoor,True,Strachocińska,83,51-511,24/7
+WRO258M,paczkomat,Operating,16.8916,51.15694,Outdoor,True,Stabłowicka,56,54-058,24/7
+WRO259M,paczkomat,Operating,17.03503,51.12038,Outdoor,True,Pl. Świętego Macieja,13-15,50-244,24/7
+WRO25A,paczkomat,Operating,16.99157,51.09499,Outdoor,True,Inżynierska,19,53-228,24/7
+WRO25BAPP,paczkomat,Operating,17.05449,51.08771,Outdoor,True,Jesionowa,45,50-504,24/7
+WRO25H,paczkomat,Operating,17.00886,51.09877,Indoor,True,Szczęśliwa,10,53-446,24/7
+WRO25HP,paczkomat,Operating,17.00778,51.10454,Indoor,False,Tęczowa,83A,53-601,PN-CZ 10-23 PT 10-23:30
+WRO261M,paczkomat,Operating,17.02884,51.13909,Outdoor,True,Parnickiego,1,51-116,24/7
+WRO262M,paczkomat,Operating,16.96396,51.16741,Outdoor,True,Wędkarzy,18,51-050,24/7
+WRO263M,paczkomat,Operating,17.04754,51.12899,Outdoor,True,Rychtalska,7,50-304,24/7
+WRO264M,paczkomat,Operating,17.03943,51.13059,Outdoor,True,Zakładowa,2/4,50-231,24/7
+WRO265M,paczkomat,Operating,17.12753,51.14296,Outdoor,True,Poleska,48,51-354,24/7
+WRO266M,paczkomat,Operating,17.13975,51.14323,Outdoor,True,Żmudzka,23,51-354,24/7
+WRO267M,paczkomat,Operating,17.11219,51.14738,Outdoor,True,Sycowska,8,51-312,24/7
+WRO268M,paczkomat,Operating,17.13629,51.14441,Outdoor,True,Kiełczowska,107,51-315,24/7
+WRO269M,paczkomat,Operating,17.13104,51.1435,Outdoor,True,Inflancka,37,51-317,24/7
+WRO26A,paczkomat,Operating,16.89723,51.15851,Outdoor,True,Wełniana,31,54-059,24/7
+WRO26BAPP,paczkomat,Operating,17.01169,51.16833,Outdoor,True,Meliorancka,36b,51-180,24/7
+WRO26H,paczkomat,Operating,17.03298,51.11328,Indoor,True,Uniwersytecka,19,50-145,24/7
+WRO26HP,paczkomat,Operating,17.03065,51.12147,Indoor,False,Pomorska,44B,50-219,PN-SB 08-22
+WRO26M,paczkomat,Operating,16.94478,51.10314,Outdoor,True,Mińska,50,54-610,24/7
+WRO26N,paczkomat,Operating,16.93303,51.09472,Outdoor,True,Gagarina,27,54-620,24/7
+WRO270M,paczkomat,Operating,17.13355,51.14321,Outdoor,True,Litewska,34,51-354,24/7
+WRO271M,paczkomat,Operating,17.11114,51.14618,Outdoor,True,Sycowska,16D,51-319,24/7
+WRO272M,paczkomat,Operating,17.1313,51.14587,Outdoor,True,Inflancka,1-3,51-354,24/7
+WRO273M,paczkomat,Operating,17.01981,51.08985,Outdoor,True,Drukarska,31,53-311,24/7
+WRO274M,paczkomat,Operating,17.06558,51.13532,Outdoor,True,Długosza,48-60,51-162,24/7
+WRO275M,paczkomat,Operating,16.87811,51.14364,Outdoor,True,Wielkopolska,72,54-027,24/7
+WRO276M,paczkomat,Operating,16.92457,51.13514,Outdoor,True,Bieńkowskiego,22,54-115,24/7
+WRO277M,paczkomat,Operating,16.9894,51.12109,Outdoor,True,Legnicka,60c,54-204,24/7
+WRO278M,paczkomat,Operating,16.9879,51.06764,Outdoor,True,Życzliwa,13,53-030,24/7
+WRO279M,paczkomat,Operating,16.90835,51.15327,Outdoor,True,Olbrachtowska,44-48,54-063,24/7
+WRO27A,paczkomat,Operating,17.0571,51.1131,Outdoor,True,Skłodowskiej-Curie,12,50-381,24/7
+WRO27BAPP,paczkomat,Operating,17.00184,51.11411,Outdoor,True,Bolesławiecka,2,53-614,24/7
+WRO27H,paczkomat,Operating,17.03338,51.12251,Indoor,True,Wincentego,19,50-252,24/7
+WRO27M,paczkomat,Operating,16.86577,51.14942,Outdoor,True,Dolnobrzeska,24,54-072,24/7
+WRO27N,paczkomat,Operating,17.02146,51.11738,Outdoor,True,Romana Dmowskiego,5,50-203,24/7
+WRO280M,paczkomat,Operating,17.0239,51.09852,Outdoor,True,Powstańców Śląskich,7,53-332,24/7
+WRO281M,paczkomat,Operating,16.96273,51.14021,Outdoor,True,Sielska,3,54-144,24/7
+WRO283M,paczkomat,Operating,17.04294,51.08924,Outdoor,True,Przestrzenna,50,50-501,24/7
+WRO284M,paczkomat,Operating,17.0104,51.09525,Outdoor,True,Gajowicka,95,53-421,24/7
+WRO285M,paczkomat,Operating,17.1102,51.14496,Outdoor,True,Zielna,10,51-313,24/7
+WRO286M,paczkomat,Operating,17.00758,51.09168,Outdoor,True,Gajowicka,137,53-407,24/7
+WRO287M,paczkomat,Operating,17.04587,51.16306,Outdoor,True,Kamieńskiego,268,51-180,24/7
+WRO288M,paczkomat,Operating,16.85278,51.14012,Outdoor,True,Pustecka,3,54-011,24/7
+WRO289M,paczkomat,Operating,16.93521,51.15637,Outdoor,True,Maślicka,148,54-107,24/7
+WRO28APP,paczkomat,Operating,17.03801,51.08676,Outdoor,True,Wieczysta,79-87,50-550,24/7
+WRO28H,paczkomat,Operating,17.05142,51.05467,Indoor,True,Kajdasza,38U/9,52-234,24/7
+WRO28HP,paczkomat,Operating,16.98857,51.1295,Indoor,False,Popowicka,97,54-236,PN-SB 09-22
+WRO28M,paczkomat,Operating,17.03482,51.12906,Outdoor,True,Trzebnicka,76D,50-310,24/7
+WRO28N,paczkomat,Operating,16.96966,51.08291,Outdoor,True,Solskiego,50,52-416,24/7
+WRO290M,paczkomat,Operating,17.03222,51.05648,Outdoor,True,Grota-Roweckiego,123,52-232,24/7
+WRO291M,paczkomat,Operating,17.01041,51.11766,Outdoor,True,Ścinawska,20,53-641,24/7
+WRO292M,paczkomat,Operating,16.93439,51.15779,Outdoor,True,Północna,1,54-105,24/7
+WRO293M,paczkomat,Operating,17.12828,51.14625,Outdoor,True,Poleska,1,51-317,24/7
+WRO294M,paczkomat,Operating,16.97252,51.13352,Outdoor,True,Kolista,20A,54-152,24/7
+WRO295M,paczkomat,Operating,17.12271,51.14647,Outdoor,True,Kiełczowska,43,51-315,24/7
+WRO296M,paczkomat,Operating,17.07121,51.14332,Outdoor,True,Sołtysowicka,25B,51-168,24/7
+WRO297M,paczkomat,Operating,16.89897,51.15464,Outdoor,True,Wojanowska,5,54-054,24/7
+WRO298M,paczkomat,Operating,17.01417,51.11505,Outdoor,True,Młodych Techników,17,53-647,24/7
+WRO299M,paczkomat,Operating,16.87946,51.12833,Outdoor,True,Piołunowa,18,54-530,24/7
+WRO29A,paczkomat,Operating,17.03611,51.08267,Outdoor,True,Armii Krajowej,1,50-541,24/7
+WRO29APP,paczkomat,Operating,17.01598,51.09835,Outdoor,True,Skwierzyńska,22,53-522,24/7
+WRO29H,paczkomat,Operating,17.06184,51.10946,Indoor,True,Norwida,20,50-374,24/7
+WRO29M,paczkomat,Operating,17.10942,51.14542,Outdoor,True,Krzywoustego,285,51-310,24/7
+WRO29N,paczkomat,Operating,17.03295,51.07468,Outdoor,True,Borowska,214,50-558,24/7
+WRO301M,paczkomat,Operating,17.04754,51.08918,Outdoor,True,Sernicka,1,50-503,24/7
+WRO302M,paczkomat,Operating,16.99924,51.13546,Outdoor,True,Osobowicka,70,51-008,24/7
+WRO304M,paczkomat,Operating,17.11115,51.10578,Outdoor,True,Bacciarellego,6,51-649,24/7
+WRO305M,paczkomat,Operating,17.08759,51.08068,Outdoor,True,Wodzisławska,4,52-017,24/7
+WRO306M,paczkomat,Operating,16.89967,51.15324,Outdoor,True,Wojanowska,82,54-050,24/7
+WRO307M,paczkomat,Operating,16.93215,51.15736,Outdoor,True,Maślicka,166,54-142,24/7
+WRO308M,paczkomat,Operating,16.88952,51.14488,Outdoor,True,Lazurowa,b/n,54-044,24/7
+WRO309M,paczkomat,Operating,16.95149,51.10246,Outdoor,True,Stanisława Dygata,1,54-622,24/7
+WRO30A,paczkomat,Operating,17.07173,51.14036,Outdoor,True,Sołtysowicka,17,51-168,24/7
+WRO30APP,paczkomat,Operating,16.96432,51.14228,Outdoor,True,Dokerska,31,54-142,24/7
+WRO30H,paczkomat,Operating,16.92362,51.1342,Indoor,True,Berga,23,54-115,24/7
+WRO30HP,paczkomat,Operating,16.96396,51.07828,Indoor,False,Solskiego,6,52-416,PN-SB 10-23
+WRO30M,paczkomat,Operating,17.08309,51.07724,Outdoor,True,Bytomska,1,52-024,24/7
+WRO30N,paczkomat,Operating,17.03957,51.13053,Outdoor,True,Zakładowa,2/4,50-231,24/7
+WRO310M,paczkomat,Operating,17.14094,51.14574,Outdoor,True,Kiełczowska,78,51-315,24/7
+WRO311M,paczkomat,Operating,17.03646,51.15198,Outdoor,True,Milicka,39,51-127,24/7
+WRO312M,paczkomat,Operating,16.95514,51.08178,Outdoor,True,Ibn Siny Awicenny,45,52-405,24/7
+WRO313M,paczkomat,Operating,16.99781,51.06488,Outdoor,True,Braterska,5,53-015,24/7
+WRO314M,paczkomat,Operating,17.08408,51.10338,Outdoor,True,Wittiga,6,51-628,24/7
+WRO315M,paczkomat,Operating,17.08663,51.1041,Outdoor,True,Wróblewskiego,25,51-657,24/7
+WRO316M,paczkomat,Operating,16.99332,51.12561,Outdoor,True,Białowieska,66,54-234,24/7
+WRO317M,paczkomat,Operating,16.99463,51.07338,Outdoor,True,Skarbowców,67,53-025,24/7
+WRO319M,paczkomat,Operating,16.98721,51.1268,Outdoor,True,Wejherowska,47,54-239,24/7
+WRO31A,paczkomat,Operating,16.95253,51.12338,Outdoor,True,Hermanowska,43,54-314,24/7
+WRO31APP,paczkomat,Operating,16.92755,51.15777,Outdoor,True,Maślicka,191,54-104,24/7
+WRO31BAPP,paczkomat,Operating,16.94578,51.05669,Outdoor,True,Zabrodzie,15A,52-327,24/7
+WRO31H,paczkomat,Operating,17.10674,51.11264,Indoor,True,Monte Cassino,1,51-681,24/7
+WRO31M,paczkomat,Operating,17.04188,51.15554,Outdoor,True,Falzmanna,19,51-128,24/7
+WRO31N,paczkomat,Operating,17.12326,51.14732,Outdoor,True,Kiełczowska,42,51-315,24/7
+WRO320M,paczkomat,Operating,16.92756,51.121,Outdoor,True,Rumiankowa,26,54-512,24/7
+WRO321M,paczkomat,Operating,17.1575,51.10123,Outdoor,True,Strachocińska,177,51-518,24/7
+WRO322M,paczkomat,Operating,17.01986,51.10158,Outdoor,True,plac Rozjezdny,1,53-505,24/7
+WRO323M,paczkomat,Operating,17.09068,51.14215,Outdoor,True,Krzywoustego,126,51-421,24/7
+WRO324M,paczkomat,Operating,16.9463,51.154,Outdoor,True,Porajowska,26/1,54-106,24/7
+WRO325M,paczkomat,Operating,17.04594,51.08707,Outdoor,True,Hubska,119B,50-501,24/7
+WRO326M,paczkomat,Operating,17.05272,51.0867,Outdoor,True,Nyska,38-46,50-505,24/7
+WRO327M,paczkomat,Operating,17.08567,51.05489,Outdoor,True,Piwniczna,1,52-123,24/7
+WRO328M,paczkomat,Operating,17.00283,51.16249,Outdoor,True,Pełczyńska,19,51-180,24/7
+WRO329M,paczkomat,Operating,16.95404,51.07272,Outdoor,True,Kwiatkowskiego,4,52-407,24/7
+WRO32A,paczkomat,Operating,16.9247,51.12326,Outdoor,True,Żernicka,211-213,54-510,24/7
+WRO32APP,paczkomat,Operating,17.02801,51.0611,Outdoor,True,Uczniowska,1,52-222,24/7
+WRO32H,paczkomat,Operating,17.05962,51.11928,Indoor,True,Walecznych,13,50-341,24/7
+WRO32HP,paczkomat,Operating,17.02516,51.11655,Indoor,False,Jagiełły,5A/U1,50-201,PN-SB 09-22
+WRO32M,paczkomat,Operating,17.06285,51.14171,Outdoor,True,Przybyszewskiego,112,51-148,24/7
+WRO32N,paczkomat,Operating,16.9893,51.1224,Outdoor,True,Legnicka,62A,54-204,24/7
+WRO330M,paczkomat,Operating,17.05048,51.0984,Outdoor,True,Świstackiego,5,50-430,24/7
+WRO331M,paczkomat,Operating,17.05184,51.11712,Outdoor,True,Sienkiewicza,52,50-349,24/7
+WRO332M,paczkomat,Operating,16.9462,51.10146,Outdoor,True,Rodziewiczówny,8,54-607,24/7
+WRO333M,paczkomat,Operating,17.01915,51.08469,Outdoor,True,Al. Wiśniowa,59,53-126,24/7
+WRO334M,paczkomat,Operating,17.04807,51.11941,Outdoor,True,Prusa,9,50-319,24/7
+WRO335M,paczkomat,Operating,17.05523,51.11048,Outdoor,True,Plac Grunwaldzki,4,50-378,24/7
+WRO337M,paczkomat,Operating,16.89373,51.15904,Outdoor,True,Stabłowicka,55,54-058,24/7
+WRO338M,paczkomat,Operating,17.04262,51.09246,Outdoor,True,Hubska,37,50-501,24/7
+WRO339M,paczkomat,Operating,17.05247,51.11517,Outdoor,True,Benedyktyńska,15,50-350,24/7
+WRO33A,paczkomat,Operating,17.03438,51.09646,Outdoor,True,Sucha,1,50-525,24/7
+WRO33APP,paczkomat,Operating,16.92037,51.14057,Outdoor,True,Trójkątna,27,54-414,24/7
+WRO33BAPP,paczkomat,Operating,16.88535,51.1699,Outdoor,True,Małomicka,12,54-079,24/7
+WRO33H,paczkomat,Operating,17.11135,51.10351,Indoor,True,Jackowskiego,57h,51-645,24/7
+WRO33M,paczkomat,Operating,17.08105,51.06623,Outdoor,True,Wileńska,12,52-113,24/7
+WRO33N,paczkomat,Operating,17.1334,51.1599,Outdoor,True,Królewska,40,51-210,24/7
+WRO340M,paczkomat,Operating,17.04073,51.09181,Outdoor,True,Gajowa,44,50-525,24/7
+WRO341M,paczkomat,Operating,17.03586,51.07806,Outdoor,True,Działkowa,50,50-538,24/7
+WRO343M,paczkomat,Operating,17.04179,51.15479,Outdoor,True,Kamieńskiego,190,51-124,24/7
+WRO344M,paczkomat,Operating,17.05443,51.1227,Outdoor,True,Orzeszkowej,61,50-305,24/7
+WRO345M,paczkomat,Operating,17.08665,51.05841,Outdoor,True,Koreańska,1,52-121,24/7
+WRO346M,paczkomat,Operating,17.0603,51.13106,Outdoor,True,Kromera,4,51-163,24/7
+WRO347M,paczkomat,Operating,16.97434,51.09476,Outdoor,True,Ostrowskiego,30,53-238,24/7
+WRO349M,paczkomat,Operating,16.96897,51.12177,Outdoor,True,Balonowa,9,54-130,24/7
+WRO34A,paczkomat,Operating,17.00896,51.09545,Outdoor,True,Jemiołowa,50/54,53-447,24/7
+WRO34APP,paczkomat,Operating,17.10003,51.10188,Outdoor,True,Pautscha,5/7,51-651,24/7
+WRO34BAPP,paczkomat,Operating,17.03682,51.06929,Outdoor,True,Przystankowa,22,52-231,24/7
+WRO34H,paczkomat,Operating,17.03029,51.11787,Outdoor,True,Dubois,22,50-207,24/7
+WRO34N,paczkomat,Operating,16.9974,51.11678,Outdoor,True,Legnicka,48,54-202,24/7
+WRO350M,paczkomat,Operating,16.99705,51.17979,Outdoor,True,Bakaliowa,b/n,51-180,24/7
+WRO351M,paczkomat,Operating,17.08081,51.06723,Outdoor,True,Pionierów,9,52-112,24/7
+WRO353M,paczkomat,Operating,16.92429,51.13517,Outdoor,True,Bieńkowskiego,22,54-115,24/7
+WRO354M,paczkomat,Operating,16.9571,51.11042,Outdoor,True,Strzegomska,222A,54-432,24/7
+WRO355M,paczkomat,Operating,17.04491,51.08336,Outdoor,True,Widna,6,50-543,24/7
+WRO356M,paczkomat,Operating,17.02228,51.17461,Outdoor,True,Księgarska,2,51-180,24/7
+WRO357M,paczkomat,Operating,16.95004,51.12445,Outdoor,True,Hermanowska,59,54-314,24/7
+WRO358M,paczkomat,Operating,16.94855,51.11635,Outdoor,True,Zemska,35,54-438,24/7
+WRO359M,paczkomat,Operating,16.99839,51.16717,Outdoor,True,Pełczyńska,49,51-180,24/7
+WRO35A,paczkomat,Operating,17.13804,51.1099,Outdoor,True,Mysłowicka,47,51-506,24/7
+WRO35BAPP,paczkomat,Operating,17.06452,51.13744,Outdoor,True,Przesmyckiego,19,51-151,24/7
+WRO35H,paczkomat,Operating,17.0419,51.12324,Indoor,True,Roosevelta,26,50-236,24/7
+WRO35HP,paczkomat,Operating,17.05109,51.10291,Indoor,False,Traugutta,78B/U2,50-418,PN-SB 10-23
+WRO35M,paczkomat,Operating,17.03267,51.15649,Outdoor,True,Poświęcka,9,51-128,24/7
+WRO35N,paczkomat,Operating,17.11148,51.1057,Outdoor,True,Bacciarellego,6,51-663,24/7
+WRO360M,paczkomat,Operating,17.12093,51.12221,Outdoor,True,Miłoszycka,97,51-502,24/7
+WRO361M,paczkomat,Operating,16.90034,51.15941,Outdoor,True,Wełniana,53,54-059,24/7
+WRO362M,paczkomat,Operating,17.05456,51.11561,Outdoor,True,Sienkiewicza,47,50-352,24/7
+WRO363M,paczkomat,Operating,17.02868,51.04756,Outdoor,True,Kryształowa,4b,52-214,24/7
+WRO364M,paczkomat,Operating,16.95505,51.13025,Outdoor,True,Metalowców,25,54-156,24/7
+WRO365M,paczkomat,Operating,17.11547,51.14079,Outdoor,True,Jankiela,2,51-313,24/7
+WRO366M,paczkomat,Operating,17.13189,51.14676,Outdoor,True,Kiełczowska,50,51-315,24/7
+WRO36A,paczkomat,Operating,17.0003,51.1009,Outdoor,True,Stalowa,70,53-425,24/7
+WRO36BAPP,paczkomat,Operating,16.9762,51.09145,Outdoor,True,Grabiszyńska,317,53-236,24/7
+WRO36HP,paczkomat,Operating,17.05292,51.0846,Indoor,False,Nyska,69,50-505,PN-SB 10-23
+WRO36M,paczkomat,Operating,17.07263,51.13806,Outdoor,True,Krzywoustego,30,51-166,24/7
+WRO36N,paczkomat,Operating,17.10603,51.14653,Outdoor,True,Sycowska,70,51-319,24/7
+WRO370M,paczkomat,Operating,16.89458,51.16122,Outdoor,True,Stabłowicka,73,54-058,24/7
+WRO371M,paczkomat,Operating,17.07788,51.14484,Outdoor,True,Al. Poprzeczna,45,51-167,24/7
+WRO372M,paczkomat,Operating,17.11995,51.11292,Outdoor,True,Swojczycka,69,51-501,24/7
+WRO373M,paczkomat,Operating,16.98224,51.06489,Outdoor,True,Buraczana,9,52-311,24/7
+WRO374M,paczkomat,Operating,16.98778,51.0675,Outdoor,True,Życzliwa,11,53-030,24/7
+WRO375M,paczkomat,Operating,17.05535,51.05365,Outdoor,True,Kajdasza,1,52-234,24/7
+WRO377M,paczkomat,Operating,16.98934,51.12848,Outdoor,True,Popowicka,134A,54-238,24/7
+WRO378M,paczkomat,Operating,17.00877,51.10064,Outdoor,True,Pereca,2,53-444,24/7
+WRO379M,paczkomat,Operating,16.96123,51.10667,Outdoor,True,Hiszpańska,19,54-409,24/7
+WRO37A,paczkomat,Operating,17.0798,51.0606,Outdoor,True,Semaforowa,26,52-115,24/7
+WRO37BAPP,paczkomat,Operating,17.01074,51.10448,Outdoor,True,Zdrowa,29,53-511,24/7
+WRO37HP,paczkomat,Operating,17.05529,51.11493,Indoor,False,Grunwaldzka,1A,50-355,PN-CZ 10-23 PT 10-23:59 SB 10-23:30
+WRO37N,paczkomat,Operating,17.12155,51.11405,Outdoor,True,Swojczycka,82,51-502,24/7
+WRO381M,paczkomat,Operating,16.96772,51.12402,Outdoor,True,Drzewieckiego,48,54-129,24/7
+WRO382M,paczkomat,Operating,17.03516,51.13558,Outdoor,True,Broniewskiego,4,51-120,24/7
+WRO384M,paczkomat,Operating,16.9475,51.15268,Outdoor,True,Rędzińska,43,54-106,24/7
+WRO386M,paczkomat,Operating,17.01862,51.11401,Outdoor,True,Generała Władysława Sikorskiego,26,53-659,24/7
+WRO387M,paczkomat,Operating,17.10053,51.06122,Outdoor,True,Opolska,197,52-013,24/7
+WRO388M,paczkomat,Operating,17.01742,51.13639,Outdoor,True,Łużycka,7,51-111,24/7
+WRO38A,paczkomat,Operating,17.02451,51.05594,Outdoor,True,Nenckiego,138,52-212,24/7
+WRO38BAPP,paczkomat,Operating,16.88294,51.14537,Outdoor,True,Żółta,3,54-043,24/7
+WRO38HP,paczkomat,Operating,16.98722,51.07841,Indoor,False,Racławicka,109A,53-149,PN-CZ 10-23 PT 10-23:59 SB 10-23:30
+WRO38M,paczkomat,Operating,17.0597,51.11354,Outdoor,True,Plac Grunwaldzki,22,50-363,24/7
+WRO38N,paczkomat,Operating,16.96566,51.11537,Outdoor,True,Nowodworska,17A,54-433,24/7
+WRO390M,paczkomat,Operating,17.01439,51.09079,Outdoor,True,Pretficza,3,53-328,24/7
+WRO391M,paczkomat,Operating,17.01193,51.10249,Outdoor,True,Zdrowa,7,53-511,24/7
+WRO397M,paczkomat,Operating,16.91599,51.12358,Outdoor,True,Żernicka,280,54-438,24/7
+WRO398M,paczkomat,Operating,17.06552,51.09174,Outdoor,True,Krakowska,98,50-427,24/7
+WRO399M,paczkomat,Operating,17.10801,51.16701,Outdoor,True,Malwowa,8,51-251,24/7
+WRO39A,paczkomat,Operating,16.98188,51.09373,Outdoor,True,Grabiszyńska,238-240,53-235,24/7
+WRO39HP,paczkomat,Operating,16.98793,51.12474,Indoor,False,Legnicka,57J,54-203,PN-SB 08-22
+WRO39M,paczkomat,Operating,17.03285,51.0897,Outdoor,True,Borowska,99,50-529,24/7
+WRO402M,paczkomat,Operating,16.9456,51.1426,Outdoor,True,Al. Śląska,1,54-118,24/7
+WRO403M,paczkomat,Operating,17.05135,51.10675,Outdoor,True,Wybrzeże Słowackiego J.,12-14,50-406,24/7
+WRO40A,paczkomat,Operating,16.9581,51.1369,Outdoor,True,Górnicza,51A,54-136,24/7
+WRO40HP,paczkomat,Operating,17.1222,51.11233,Indoor,False,Magellana,24A,51-505,PN-CZ 10-23 PT-SB 10-23:30
+WRO40M,paczkomat,Operating,17.07394,51.14944,Outdoor,True,Redycka,8,51-169,24/7
+WRO40N,paczkomat,Operating,16.9621,51.0955,Outdoor,True,Krzemieniecka,46A,54-613,24/7
+WRO41A,paczkomat,Operating,17.04793,51.09894,Outdoor,True,Kościuszki,133A,50-440,24/7
+WRO41BAPP,paczkomat,Operating,16.9956,51.11255,Outdoor,True,Robotnicza,96,53-608,24/7
+WRO41HP,paczkomat,Operating,17.01239,51.08712,Indoor,False,Powstańców Śląskich,139/1B,53-317,PN-SB 10-23
+WRO41M,paczkomat,Operating,16.86599,51.1455,Outdoor,True,Średzka,41,54-001,24/7
+WRO41N,paczkomat,Operating,17.00134,51.0625,Outdoor,True,al. Karkonoska,52,53-015,24/7
+WRO42HP,paczkomat,Operating,17.00913,51.11403,Indoor,False,Kruszwicka,8A,53-652,PN-SB 06-21
+WRO42M,paczkomat,Operating,17.05755,51.11776,Outdoor,True,Reja,46,50-354,24/7
+WRO42N,paczkomat,Operating,17.0671,51.13686,Outdoor,True,Jana Długosza,74,51-162,24/7
+WRO43A,paczkomat,Operating,17.04686,51.11811,Outdoor,True,Sienkiewicza,22,50-335,24/7
+WRO43HP,paczkomat,Operating,16.92846,51.13653,Indoor,False,Architektów,14A,54-115,PN-SB 09-22
+WRO43M,paczkomat,Operating,17.05684,51.12446,Outdoor,True,Jaracza,40,50-305,24/7
+WRO43N,paczkomat,Operating,16.94417,51.10578,Outdoor,True,Graniczna,2,54-610,24/7
+WRO44HP,paczkomat,Operating,17.02354,51.12022,Indoor,False,Mieszczańska,25,50-201,PN-SB 06-23
+WRO45A,paczkomat,Operating,17.15024,51.14459,Outdoor,True,Kiełczowska,191,51-315,24/7
+WRO45HP,paczkomat,Operating,16.99864,51.1769,Indoor,False,Waniliowa,15A,51-180,PN-SB 06-23
+WRO45M,paczkomat,Operating,17.05911,51.05145,Outdoor,True,Buforowa,100,52-131,24/7
+WRO45N,paczkomat,Operating,17.00317,51.06807,Outdoor,True,Przyjaźni,2,53-030,24/7
+WRO46M,paczkomat,Operating,16.89781,51.14142,Outdoor,True,Rajska,69,54-028,24/7
+WRO46N,paczkomat,Operating,16.9929,51.12379,Outdoor,True,Białowieska,13b,54-234,24/7
+WRO47BAPP,paczkomat,Operating,16.9807,51.06701,Outdoor,True,Łanowa,2B,52-311,24/7
+WRO47HP,paczkomat,Operating,17.14321,51.15918,Indoor,False,Zatorska,162,51-215,PN-SB 06-23
+WRO47M,paczkomat,Operating,17.00493,51.07461,Outdoor,True,Krzycka,1,53-019,24/7
+WRO48BAPP,paczkomat,Operating,16.89032,51.13185,Outdoor,True,Zakopiańska,33,54-031,24/7
+WRO48M,paczkomat,Operating,16.93134,51.12223,Outdoor,True,Rumiankowa,1,54-512,24/7
+WRO49BAPP,paczkomat,Operating,16.94987,51.12644,Outdoor,True,Majakowskiego,13,54-317,24/7
+WRO49HP,paczkomat,Operating,17.12361,51.10665,Indoor,False,Vespucciego,26c,51-505,PN-SB 06-23
+WRO49M,paczkomat,Operating,16.97437,51.13364,Outdoor,True,Kolista,14K,54-152,24/7
+WRO50HP,paczkomat,Operating,17.05088,51.05403,Indoor,False,Kajdasza,46,52-234,PN-SB 06-23
+WRO50M,paczkomat,Operating,16.97049,51.11034,Outdoor,True,Muchoborska,17,54-424,24/7
+WRO51HP,paczkomat,Operating,16.99552,51.0753,Indoor,False,Skarbowców,45,53-025,PN-SB 06-23
+WRO51M,paczkomat,Operating,17.02593,51.13768,Outdoor,True,Obornicka,68,51-113,24/7
+WRO52HP,paczkomat,Operating,16.98616,51.07744,Indoor,False,Racławicka,96C,53-146,PN-SB 06-23
+WRO52M,paczkomat,Operating,17.03248,51.14467,Outdoor,True,Kępińska,1,51-132,24/7
+WRO53HP,paczkomat,Operating,17.02022,51.1149,Indoor,False,Sikorskiego,13,53-659,PN-SB 06-23
+WRO53M,paczkomat,Operating,17.06064,51.13411,Outdoor,True,Długosza,34,51-162,24/7
+WRO54HP,paczkomat,Operating,17.01114,51.11128,Indoor,False,Braniborska,48,53-680,PN-SB 06-23
+WRO54M,paczkomat,Operating,16.94125,51.14678,Outdoor,True,Królewiecka,27,54-117,24/7
+WRO55HP,paczkomat,Operating,17.05403,51.08783,Indoor,False,Jesionowa,43,50-504,PN-PT 06-23 SB 07-23
+WRO55M,paczkomat,Operating,17.04278,51.0756,Outdoor,True,Świeradowska,51/57,50-559,24/7
+WRO56HP,paczkomat,Operating,17.09926,51.13462,Indoor,False,Kowalska,63,51-427,PN-PT 06-23 SB 07-23
+WRO56M,paczkomat,Operating,16.921,51.1384,Outdoor,True,Grabowa,22,54-115,24/7
+WRO57HP,paczkomat,Operating,16.95681,51.08213,Indoor,False,Chachaja,1A,52-405,PN-PT 06-23 SB 07-23
+WRO57M,paczkomat,Operating,17.00658,51.077,Outdoor,True,Powstańców Śląskich,211A,53-140,24/7
+WRO58HP,paczkomat,Operating,17.01306,51.12393,Indoor,False,Długa,55K,53-657,PN-PT 06-23 SB 07-23
+WRO58M,paczkomat,Operating,17.10981,51.13258,Outdoor,True,Kowalska,112,51-424,24/7
+WRO59HP,paczkomat,Operating,17.06673,51.115,Indoor,False,Sienkiewicza,131,50-356,PN-PT 06-23 SB 07-23
+WRO59M,paczkomat,Operating,16.8639,51.1464,Outdoor,True,Średzka,40,54-017,24/7
+WRO60HP,paczkomat,Operating,17.08438,51.10213,Indoor,False,Edwarda Wittiga,9,51-628,PN-PT 06-23 SB 07-23
+WRO60M,paczkomat,Operating,17.03516,51.08275,Outdoor,True,Borowska,134,50-552,24/7
+WRO61HP,paczkomat,Operating,17.06122,51.05295,Indoor,False,Wagnera,18,52-129,PN-PT 06-23 SB 07-23
+WRO61M,paczkomat,Operating,17.11725,51.14839,Outdoor,True,Bierutowska,4-6,51-317,24/7
+WRO62HP,paczkomat,Operating,17.01044,51.1178,Indoor,False,Ścinawska,20,53-629,PN-PT 06-23 SB 07-23
+WRO62M,paczkomat,Operating,16.89648,51.15499,Outdoor,True,Daktylowa,8,54-054,24/7
+WRO63HP,paczkomat,Operating,17.04581,51.1211,Indoor,True,Oleśnicka,20,50-320,24/7
+WRO63M,paczkomat,Operating,17.02481,51.05978,Outdoor,True,Parafialna,60,52-223,24/7
+WRO64M,paczkomat,Operating,17.04735,51.08865,Outdoor,True,Hubska,84-86,50-502,24/7
+WRO65M,paczkomat,Operating,16.9579,51.11273,Outdoor,True,Gubińska,4,54-434,24/7
+WRO67M,paczkomat,Operating,17.03565,51.09172,Outdoor,True,Ciepła,22,50-521,24/7
+WRO68M,paczkomat,Operating,16.87447,51.16301,Outdoor,True,Modelskiego,1,54-702,24/7
+WRO69M,paczkomat,Operating,17.03887,51.09961,Outdoor,True,Dworcowa,33,50-456,24/7
+WRO70M,paczkomat,Operating,17.06856,51.08025,Outdoor,True,Międzyleska 6b,6B,50-514,24/7
+WRO71M,paczkomat,Operating,16.99432,51.1743,Outdoor,True,Pełczyńska,113,51-180,24/7
+WRO72M,paczkomat,Operating,17.12835,51.15434,Outdoor,True,Wilanowska,4,51-206,24/7
+WRO73M,paczkomat,Operating,17.00748,51.11165,Outdoor,True,Braniborska,82,53-680,24/7
+WRO74M,paczkomat,Operating,16.9612,51.1221,Outdoor,True,Balonowa,30,54-129,24/7
+WRO75M,paczkomat,Operating,16.93337,51.0956,Outdoor,True,Gagarina,21,54-620,24/7
+WRO79M,paczkomat,Operating,17.0397,51.09614,Outdoor,True,Sucha,15C,50-086,24/7
+WRO80M,paczkomat,Operating,17.01876,51.09446,Outdoor,True,Powstańców Śląskich,95,53-332,24/7
+WRO81M,paczkomat,Operating,16.89866,51.1436,Outdoor,True,Starogajowa,6,54-047,24/7
+WRO82M,paczkomat,Operating,17.02059,51.08873,Outdoor,True,Drukarska,38,53-312,24/7
+WRO83M,paczkomat,Operating,17.04753,51.12899,Outdoor,True,Rychtalska,7,50-304,24/7
+WRO85M,paczkomat,Operating,17.05884,51.04961,Outdoor,True,Sarnia,4,52-129,24/7
+WRO86M,paczkomat,Operating,16.89862,51.16738,Outdoor,True,Stabłowicka,118,54-062,24/7
+WRO87M,paczkomat,Operating,17.0601,51.13312,Outdoor,True,Długosza,14,51-162,24/7
+WRO88M,paczkomat,Operating,17.0324,51.10534,Outdoor,True,Plac Teatralny,3,50-051,24/7
+WRO89M,paczkomat,Operating,17.08242,51.06209,Outdoor,True,Afgańska,3,52-117,24/7
+WRO90M,paczkomat,Operating,17.01099,51.06509,Outdoor,True,Ożynowa,51B,53-009,24/7
+WRO911,paczkomat,Operating,17.02386,51.0997,Outdoor,True,Zielińskiego,22A,53-534,24/7
+WRO91M,paczkomat,Operating,17.02713,51.08946,Outdoor,True,Kamienna,61/63,53-307,24/7
+WRO92M,paczkomat,Operating,17.02485,51.09149,Outdoor,True,Komandorska,118/120,53-345,24/7
+WRO93M,paczkomat,Operating,17.04531,51.08933,Outdoor,True,Hubska,80,50-502,24/7
+WRO94M,paczkomat,Operating,17.05667,51.08528,Outdoor,True,Piękna,56,50-506,24/7
+WRO95M,paczkomat,Operating,17.02136,51.09283,Outdoor,True,Wielka,33,50-529,24/7
+WRO96M,paczkomat,Operating,17.03864,51.08093,Outdoor,True,Brzoskwiniowa,8,50-539,24/7
+WRO97M,paczkomat,Operating,16.97794,51.19636,Outdoor,True,Pęgowska,4,51-180,24/7
+WRO986,paczkomat,Operating,17.08432,51.14081,Outdoor,True,Krzywoustego,110,51-421,24/7
+WRO98M,paczkomat,Operating,16.99796,51.06273,Outdoor,True,Aleja Karkonoska,49,53-015,24/7
+WRO99M,paczkomat,Operating,17.07997,51.07974,Outdoor,True,Opolska,15E,52-010,24/7
