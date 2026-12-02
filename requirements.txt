@@ -1,0 +1,9 @@
+fastapi==0.165.0
+uvicorn==0.54.0
+shapely==2.2.0
+pyproj==3.8.0
+numpy>=1.26
+requests>=2.31
+# testy
+pytest==9.1.1
+httpx2==2.13.1
