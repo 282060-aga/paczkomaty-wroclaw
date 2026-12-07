@@ -90,3 +90,6 @@ pytest
 ```
 
 Testy sprawdzają odczyt bazy, zapytania przestrzenne, zgodność wyników API z analizą QGIS i wszystkie endpointy. GitHub Actions uruchamia je automatycznie przy każdym pushu i pull requeście, a także buduje obraz Dockera.
+
+Tablica zadań (Kanban): https://github.com/users/keozyna/projects/2
+Harmonogram (wykres Gantta):[docs/harmonogram-gantt.xlsx](docs/harmonogram-gantt.xlsx)
