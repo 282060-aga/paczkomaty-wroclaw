@@ -1,0 +1,17 @@
+# Uruchomienie API jednym poleceniem:  docker compose up --build
+# Testy w kontenerze:                   docker compose run --rm api pytest
+services:
+  api:
+    build: .
+    image: paczkomaty-api
+    container_name: paczkomaty-api
+    ports:
+      - "8000:8000"
+    environment:
+      # Ścieżka do bazy wewnątrz kontenera (domyślna wartość z config.py).
+      PACZKOMATY_DB: /app/paczkomaty.sqlite
+    volumes:
+      # Baza z repozytorium podpięta do kontenera: po podmianie pliku wystarczy
+      # restart (docker compose restart), bez przebudowy obrazu.
+      - ./paczkomaty.sqlite:/app/paczkomaty.sqlite:ro
+    restart: unless-stopped
