@@ -1,0 +1,14 @@
+# Do obrazu trafia tylko to, czego potrzebuje API (patrz Dockerfile).
+.git
+.github
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+*.gpkg
+*.png
+*.qgz
+*.qmd
+inpost_wroclaw.csv
+docs

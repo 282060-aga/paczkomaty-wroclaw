@@ -1,0 +1,52 @@
+# CI: przy każdym pushu i pull requeście uruchamia testy i sprawdza obraz Dockera.
+name: Testy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  pytest:
+    name: Testy pytest
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobranie kodu
+        uses: actions/checkout@v7
+
+      - name: Instalacja Pythona
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Instalacja zależności
+        run: pip install -r requirements.txt
+
+      - name: Uruchomienie testów
+        run: pytest -v
+
+  docker:
+    name: Obraz Dockera
+    runs-on: ubuntu-latest
+    needs: pytest
+    steps:
+      - name: Pobranie kodu
+        uses: actions/checkout@v7
+
+      - name: Budowanie obrazu
+        run: docker build -t paczkomaty-api .
+
+      - name: Testy wewnątrz kontenera
+        run: docker run --rm paczkomaty-api pytest -q
+
+      - name: Start API i sprawdzenie /zdrowie
+        run: |
+          docker run -d --name api -p 8000:8000 paczkomaty-api
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/zdrowie; then exit 0; fi
+            sleep 1
+          done
+          docker logs api
+          exit 1

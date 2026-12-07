@@ -61,5 +61,7 @@ Plik `paczkomaty.geojson` można przeciągnąć prosto do QGIS.
 pytest
 ```
 
-Testy (32) są w katalogu `tests/`: odczyt bazy, zapytania przestrzenne, zgodność z QGIS
+Testy (44) są w katalogu `tests/`: odczyt bazy, zapytania przestrzenne, zgodność z QGIS
 i wszystkie endpointy.
+
+W Dockerze: `docker compose run --rm api pytest`. Uruchomienie API w Dockerze opisuje [README](../README.md#uruchomienie-w-dockerze).

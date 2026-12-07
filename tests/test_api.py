@@ -1,5 +1,7 @@
 """Testy endpointów FastAPI."""
 
+import pytest
+
 RYNEK = {"lat": 51.1099, "lon": 17.0326}
 
 
@@ -82,3 +84,68 @@ def test_podsumowanie(klient):
     dane = klient.get("/statystyki").json()
     assert dane["pokrycie_300m_proc"] == 30.34
     assert dane["liczba_paczkomatow"] == 589
+
+
+# --- testy dodane w części 4 (DevOps) ------------------------------------
+
+
+def test_strona_glowna_wymienia_endpointy(klient):
+    dane = klient.get("/").json()
+    assert dane["dokumentacja"] == "/docs"
+    assert "/najblizszy" in dane["endpointy"]
+
+
+def test_dokumentacja_swagger_dostepna(klient):
+    assert klient.get("/docs").status_code == 200
+    schemat = klient.get("/openapi.json").json()
+    assert "/najblizszy" in schemat["paths"]
+
+
+def test_punkty_pop(klient):
+    dane = klient.get("/paczkomaty", params={"typ": "punkt"}).json()
+    assert dane["liczba"] == 66
+    assert all(f["properties"]["typ"] == "punkt" for f in dane["features"])
+
+
+def test_nieznany_typ_punktu_422(klient):
+    assert klient.get("/paczkomaty", params={"typ": "skrytka"}).status_code == 422
+
+
+@pytest.mark.parametrize(
+    ("sortuj", "pole", "malejaco"),
+    [
+        ("pokrycie", "pokrycie_300m_proc", True),
+        ("liczba", "liczba_paczkomatow", True),
+        ("gestosc", "gestosc_na_km2", True),
+    ],
+)
+def test_sortowanie_osiedli(klient, sortuj, pole, malejaco):
+    dane = klient.get("/osiedla", params={"sortuj": sortuj}).json()
+    wartosci = [o[pole] for o in dane]
+    assert wartosci == sorted(wartosci, reverse=malejaco)
+
+
+def test_nieznane_sortowanie_422(klient):
+    assert klient.get("/osiedla", params={"sortuj": "wzrost"}).status_code == 422
+
+
+def test_najblizszy_bez_wspolrzednych_422(klient):
+    assert klient.get("/najblizszy").status_code == 422
+
+
+def test_najblizszy_poza_wroclawiem(klient):
+    # Poznań: punkt w Polsce, ale poza osiedlami Wrocławia.
+    dane = klient.get("/najblizszy", params={"lat": 52.4064, "lon": 16.9252}).json()
+    assert dane["zapytanie"]["osiedle"] is None
+    assert dane["features"][0]["properties"]["w_zasiegu_300m"] is False
+
+
+def test_w_zasiegu_300m_zgodne_z_odlegloscia(klient):
+    dane = klient.get("/najblizszy", params={**RYNEK, "liczba": 20}).json()
+    for f in dane["features"]:
+        wlasciwosci = f["properties"]
+        assert wlasciwosci["w_zasiegu_300m"] == (wlasciwosci["odleglosc_m"] <= 300)
+
+
+def test_osiedle_wielkosc_liter_bez_znaczenia(klient):
+    assert klient.get("/osiedla/HUBY").json()["nazwa"] == "Huby"
