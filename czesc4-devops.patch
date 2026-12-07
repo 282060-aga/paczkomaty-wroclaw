@@ -1,0 +1,605 @@
+From 0ea598445949a5bac5098a38ebaeeddb991a1e08 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Szymu=C5=9B?= <noreply@users.noreply.github.com>
+Date: Mon, 7 Dec 2026 20:44:58 +0000
+Subject: [PATCH] =?UTF-8?q?Cz=C4=99=C5=9B=C4=87=204:=20Docker,=20CI=20(Git?=
+ =?UTF-8?q?Hub=20Actions),=20dodatkowe=20testy=20API=20i=20README?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- Dockerfile, .dockerignore i docker-compose.yml (healthcheck na /zdrowie)
+- workflow GitHub Actions: pytest + budowanie obrazu i testy w kontenerze
+- 12 nowych testów endpointów (razem 44)
+- README po polsku: opis, źródła danych, uruchomienie lokalne i w Dockerze,
+  endpointy, analiza QGIS z mapami i wynikami
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01YRd46qBXQ4wQxNKAWgXmf3
+---
+ .dockerignore               |  14 ++
+ .github/workflows/testy.yml |  52 ++++++
+ Dockerfile                  |  35 ++++
+ README.md                   | 334 +++++++++++++++++++++++++++++-------
+ docker-compose.yml          |  13 ++
+ docs/API.md                 |   4 +-
+ tests/test_api.py           |  67 ++++++++
+ 7 files changed, 460 insertions(+), 59 deletions(-)
+ create mode 100644 .dockerignore
+ create mode 100644 .github/workflows/testy.yml
+ create mode 100644 Dockerfile
+ create mode 100644 docker-compose.yml
+
+diff --git a/.dockerignore b/.dockerignore
+new file mode 100644
+index 0000000..b90b1e4
+--- /dev/null
++++ b/.dockerignore
+@@ -0,0 +1,14 @@
++# Do obrazu trafia tylko to, czego potrzebuje API (patrz Dockerfile).
++.git
++.github
++.venv
++venv
++__pycache__
++*.pyc
++.pytest_cache
++*.gpkg
++*.png
++*.qgz
++*.qmd
++inpost_wroclaw.csv
++docs
+diff --git a/.github/workflows/testy.yml b/.github/workflows/testy.yml
+new file mode 100644
+index 0000000..483b8a8
+--- /dev/null
++++ b/.github/workflows/testy.yml
+@@ -0,0 +1,52 @@
++# CI: przy każdym pushu i pull requeście uruchamia testy i sprawdza obraz Dockera.
++name: Testy
++
++on:
++  push:
++    branches: [main]
++  pull_request:
++  workflow_dispatch:
++
++jobs:
++  pytest:
++    name: Testy pytest
++    runs-on: ubuntu-latest
++    steps:
++      - name: Pobranie kodu
++        uses: actions/checkout@v7
++
++      - name: Instalacja Pythona
++        uses: actions/setup-python@v7
++        with:
++          python-version: "3.13"
++          cache: pip
++
++      - name: Instalacja zależności
++        run: pip install -r requirements.txt
++
++      - name: Uruchomienie testów
++        run: pytest -v
++
++  docker:
++    name: Obraz Dockera
++    runs-on: ubuntu-latest
++    needs: pytest
++    steps:
++      - name: Pobranie kodu
++        uses: actions/checkout@v7
++
++      - name: Budowanie obrazu
++        run: docker build -t paczkomaty-api .
++
++      - name: Testy wewnątrz kontenera
++        run: docker run --rm paczkomaty-api pytest -q
++
++      - name: Start API i sprawdzenie /zdrowie
++        run: |
++          docker run -d --name api -p 8000:8000 paczkomaty-api
++          for i in $(seq 1 30); do
++            if curl -fsS http://127.0.0.1:8000/zdrowie; then exit 0; fi
++            sleep 1
++          done
++          docker logs api
++          exit 1
+diff --git a/Dockerfile b/Dockerfile
+new file mode 100644
+index 0000000..142c159
+--- /dev/null
++++ b/Dockerfile
+@@ -0,0 +1,35 @@
++# Obraz z mini-API paczkomatów InPost (FastAPI + uvicorn).
++# Budowanie:   docker build -t paczkomaty-api .
++# Uruchomienie: docker run -p 8000:8000 paczkomaty-api
++FROM python:3.13-slim
++
++# Bez plików .pyc i z logami wypisywanymi od razu (widać je w `docker logs`).
++ENV PYTHONDONTWRITEBYTECODE=1 \
++    PYTHONUNBUFFERED=1 \
++    PIP_NO_CACHE_DIR=1 \
++    PIP_DISABLE_PIP_VERSION_CHECK=1
++
++WORKDIR /app
++
++# Najpierw same zależności: ta warstwa jest budowana ponownie tylko wtedy,
++# gdy zmieni się requirements.txt, więc kolejne budowania są szybkie.
++COPY requirements.txt .
++RUN pip install -r requirements.txt
++
++# Kod API, baza danych i testy (testy porównują wyniki z statystyki_osiedla.csv).
++COPY pyproject.toml paczkomaty.sqlite statystyki_osiedla.csv ./
++COPY src/ src/
++COPY tests/ tests/
++
++# Serwer nie musi działać jako root (katalog /app należy do użytkownika api,
++# żeby pytest mógł zapisać swoją pamięć podręczną).
++RUN useradd --create-home api && chown -R api /app
++USER api
++
++EXPOSE 8000
++
++# Docker co 30 s sprawdza endpoint /zdrowie (status "healthy" w `docker ps`).
++HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
++    CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/zdrowie', timeout=4)"
++
++CMD ["uvicorn", "paczkomaty_api.main:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8000"]
+diff --git a/README.md b/README.md
+index 8f87934..45d3a38 100644
+--- a/README.md
++++ b/README.md
+@@ -1,58 +1,276 @@
+-# paczkomaty-wroclaw
+-Baza i mini-API paczkomatów InPost we Wrocławiu z analizą dostępności
+-
+-Analiza dostępności w QGIS (strefy 300 m)
+-Celem analizy było sprawdzenie, które osiedla Wrocławia nie mają paczkomatu InPost w zasięgu 300 m dojścia.
+-
+-Dane
+-Plik	Opis
+-paczkomaty.sqlite	baza SpatiaLite (EPSG:2180): warstwy osiedla (48 osiedli) i paczkomaty (655 punktów InPost)
+-paczkomaty_projekt.qgz	projekt QGIS z wszystkimi warstwami i trzema wydrukami map
+-bufor_300m.gpkg	strefa 300 m wokół paczkomatów (bufory scalone)
+-strefa_300m_miasto.gpkg	ta sama strefa przycięta do granic miasta (do prezentacji na mapie)
+-osiedla_statystyki.gpkg	osiedla z liczbą paczkomatów
+-osiedla_pokrycie.gpkg	osiedla z liczbą paczkomatów i % powierzchni w zasięgu 300 m
+-poza_zasiegiem.gpkg	obszary osiedli bez paczkomatu w promieniu 300 m
+-statystyki_osiedla.csv	tabela wyników dla 48 osiedli (UTF-8)
+-Aby otworzyć analizę: pobierz repozytorium i otwórz paczkomaty_projekt.qgz w QGIS (ścieżki do warstw są względne).
+-
+-Metoda
+-Wczytanie warstw osiedla i paczkomaty z bazy SpatiaLite (układ PUWG 1992, EPSG:2180, jednostki w metrach).
+-Filtr "typ" = 'paczkomat': analizą objęto 589 paczkomatów, bez 66 PaczkoPunktów (punkty POP- w sklepach).
+-Bufor 300 m wokół każdego paczkomatu, z agregacją (scaleniem) nakładających się stref.
+-Policz punkty w poligonie: liczba paczkomatów w każdym osiedlu (NUMPOINTS).
+-Analiza nakładania się: powierzchnia (bufor_300m_area, m²) i odsetek powierzchni osiedla w zasięgu 300 m (bufor_300m_pc, %).
+-Różnica: osiedla minus strefa 300 m, czyli obszary poza zasięgiem.
+-Mapa ciepła (promień 500 m) do pokazania zagęszczenia paczkomatów.
+-3 paczkomaty leżą tuż za granicą miasta. Pozostawiono je w analizie, bo obsługują mieszkańców osiedli przygranicznych (wpływ na wynik: 30,34% zamiast 30,33%).
+-
+-Mapy
+-Pokrycie osiedli strefą 300 m
+-
+-Pokrycie osiedli
+-
+-Zagęszczenie paczkomatów
+-
+-Zagęszczenie paczkomatów
+-
+-Obszary bez paczkomatu w zasięgu 300 m
+-
+-Obszary poza zasięgiem
+-
+-Wyniki
+-Strefa 300 m obejmuje 30,3% powierzchni Wrocławia (292,5 km²).
+-Bieńkowice to jedyne osiedle bez żadnego paczkomatu w zasięgu 300 m (0%).
+-Pokrycie poniżej 10% mają też: Świniary (3,1%), Osobowice - Rędzin (5,7%), Zacisze - Zalesie - Szczytniki (8,2%), Jerzmanowo - Jarnołtów - Strachowice - Osiniec (8,5%).
+-Najlepiej obsłużone są osiedla centralne: Powstańców Śląskich (96,1%), Huby (91,5%), Przedmieście Świdnickie (90,7%), Nadodrze (86,7%).
+-Największe zagęszczenie: Huby (9,7 paczkomatu/km²), Plac Grunwaldzki (9,0/km²), Powstańców Śląskich (8,4/km²).
+-Pokrycie	Liczba osiedli
+-bardzo słabe (< 25%)	12
+-słabe (25–50%)	20
+-średnie (50–75%)	8
+-dobre (> 75%)	8
+-Pełna tabela: statystyki_osiedla.csv.
+-
+-Ograniczenia
+-Bufor liczony jest w linii prostej. Rzeczywista droga piesza (ulice, rzeki, tory) jest dłuższa, więc faktyczny zasięg jest mniejszy. Dokładniejszym podejściem byłyby izochrony po sieci drogowej (np. wtyczka ORS Tools / QNEAT3).
+-Odsetek liczony jest od całej powierzchni osiedla, także lasów, pól i terenów niezabudowanych. Dlatego osiedla peryferyjne (Leśnica, Osobowice, Świniary) wypadają gorzej, niż wynikałoby to z liczby mieszkańców bez dostępu.
+-Wyniki zależą od kompletności danych pobranych z API InPost.
++# Paczkomaty InPost we Wrocławiu
++
++[![Testy](https://github.com/282060-aga/paczkomaty-wroclaw/actions/workflows/testy.yml/badge.svg)](https://github.com/282060-aga/paczkomaty-wroclaw/actions/workflows/testy.yml)
++
++Baza danych przestrzennych i mini-API paczkomatów InPost we Wrocławiu z analizą
++ich dostępności pieszej. Sprawdzamy, które osiedla Wrocławia nie mają paczkomatu
++w zasięgu 300 m dojścia.
++
++Projekt składa się z czterech części:
++
++1. **Dane i baza** – pobranie punktów InPost z API i zapisanie ich razem z granicami
++   osiedli w bazie SpatiaLite (`paczkomaty.sqlite`).
++2. **Analiza w QGIS** – strefy dojścia 300 m, statystyki osiedli i mapy.
++3. **Mini-API (FastAPI)** – dane i zapytania przestrzenne dostępne przez HTTP.
++4. **DevOps i dokumentacja** – Docker, automatyczne testy (GitHub Actions), ten plik.
++
++## Spis treści
++
++- [Struktura repozytorium](#struktura-repozytorium)
++- [Źródła danych](#źródła-danych)
++- [Uruchomienie lokalne](#uruchomienie-lokalne)
++- [Uruchomienie w Dockerze](#uruchomienie-w-dockerze)
++- [Endpointy API](#endpointy-api)
++- [Testy i CI](#testy-i-ci)
++- [Analiza dostępności w QGIS](#analiza-dostępności-w-qgis-strefy-300-m)
++- [Wyniki](#wyniki)
++- [Ograniczenia](#ograniczenia)
++
++## Struktura repozytorium
++
++| Plik / katalog | Opis |
++|---|---|
++| `pobieranie.py` | skrypt pobierający punkty InPost we Wrocławiu z API ShipX |
++| `inpost_wroclaw.csv` | pobrane punkty InPost (655 wierszy) |
++| `paczkomaty.sqlite` | baza SpatiaLite (EPSG:2180): warstwy `osiedla` (48 osiedli) i `paczkomaty` (655 punktów) |
++| `paczkomaty_projekt.qgz` | projekt QGIS z wszystkimi warstwami i trzema wydrukami map |
++| `*.gpkg` | warstwy wynikowe analizy QGIS (opis niżej) |
++| `statystyki_osiedla.csv` | tabela wyników dla 48 osiedli (UTF-8) |
++| `mapa*.png` | mapy wyeksportowane z QGIS |
++| `src/paczkomaty_api/` | kod mini-API (FastAPI) |
++| `tests/` | testy automatyczne (pytest) |
++| `docs/API.md` | szczegółowy opis API |
++| `Dockerfile`, `docker-compose.yml` | uruchomienie API w kontenerze |
++| `.github/workflows/testy.yml` | CI: testy przy każdym pushu i pull requeście |
++
++## Źródła danych
++
++- **Punkty InPost** – publiczne API InPost ShipX
++  (`https://api-shipx-pl.easypack24.net/v1/points?city=Wrocław`), pobrane skryptem
++  `pobieranie.py`. Punkty o nazwach zaczynających się od `POP-` to PaczkoPunkty
++  w sklepach (typ `punkt`, 66 szt.), pozostałe to paczkomaty (typ `paczkomat`, 589 szt.).
++- **Granice osiedli** – 48 osiedli Wrocławia z portalu Otwarte Dane Wrocław
++  (warstwa granic osiedli), zapisane w tabeli `osiedla`.
++- Układ współrzędnych bazy: **PUWG 1992 (EPSG:2180)**, jednostki w metrach.
++  API przyjmuje i zwraca współrzędne w **WGS84 (EPSG:4326)**.
++
++## Uruchomienie lokalne
++
++Potrzebny jest Python 3.11 lub nowszy (testowane na 3.13).
++
++```bash
++git clone https://github.com/282060-aga/paczkomaty-wroclaw.git
++cd paczkomaty-wroclaw
++
++python -m venv .venv
++.venv\Scripts\activate            # Windows
++# source .venv/bin/activate       # Linux / macOS
++
++pip install -r requirements.txt
++uvicorn paczkomaty_api.main:app --app-dir src --reload
++```
++
++Następnie otwórz w przeglądarce:
++
++- http://127.0.0.1:8000/docs – interaktywna dokumentacja (Swagger), można tam
++  wywoływać endpointy bez pisania kodu,
++- http://127.0.0.1:8000/zdrowie – szybkie sprawdzenie, czy API działa.
++
++Ścieżkę do bazy można zmienić zmienną środowiskową `PACZKOMATY_DB`
++(domyślnie `paczkomaty.sqlite` w katalogu głównym repozytorium).
++
++## Uruchomienie w Dockerze
++
++Potrzebny jest zainstalowany [Docker Desktop](https://www.docker.com/products/docker-desktop/)
++(Windows / macOS) albo Docker Engine (Linux).
++
++```bash
++docker compose up --build
++```
++
++API będzie dostępne pod tym samym adresem: http://127.0.0.1:8000/docs.
++Zatrzymanie: `Ctrl+C` (albo `docker compose down`, jeśli uruchomiono z `-d`).
++
++Inne przydatne polecenia:
++
++```bash
++docker compose up --build -d        # uruchomienie w tle
++docker compose logs -f              # podgląd logów
++docker compose run --rm api pytest  # testy wewnątrz kontenera
++docker compose down                 # zatrzymanie i usunięcie kontenera
++```
++
++Bez docker compose:
++
++```bash
++docker build -t paczkomaty-api .
++docker run --rm -p 8000:8000 paczkomaty-api
++```
++
++Obraz zawiera tylko to, czego potrzebuje API (kod, bazę `paczkomaty.sqlite`
++i testy). Pliki QGIS i mapy są pomijane (`.dockerignore`). Docker sam sprawdza
++co 30 s endpoint `/zdrowie`, więc w `docker ps` widać status `healthy`.
++
++## Endpointy API
++
++| Metoda i adres | Opis | Format |
++|---|---|---|
++| `GET /` | informacje o API i lista endpointów | JSON |
++| `GET /zdrowie` | czy API działa i ma wczytane dane | JSON |
++| `GET /paczkomaty` | lista punktów; filtry `typ` (`paczkomat`/`punkt`), `osiedle`, `calodobowe` | GeoJSON |
++| `GET /paczkomaty/{nazwa}` | jeden punkt, np. `/paczkomaty/WRO03B` | GeoJSON |
++| `GET /najblizszy?lat=&lon=&liczba=` | najbliższe paczkomaty z odległością w metrach i osiedlem punktu | GeoJSON |
++| `GET /w-promieniu?lat=&lon=&promien=` | paczkomaty w promieniu (domyślnie 300 m) | GeoJSON |
++| `GET /osiedla?sortuj=` | statystyki 48 osiedli (`nazwa`, `pokrycie`, `liczba`, `gestosc`) | JSON |
++| `GET /osiedla/{nazwa}` | statystyki jednego osiedla, np. `/osiedla/Huby` | JSON |
++| `GET /osiedla/geojson` | granice osiedli ze statystykami, do pobrania lub do QGIS | GeoJSON |
++| `GET /statystyki` | podsumowanie dla całego Wrocławia | JSON |
++
++### Przykłady
++
++Najbliższe 3 paczkomaty od Rynku:
++
++```bash
++curl "http://127.0.0.1:8000/najblizszy?lat=51.1099&lon=17.0326&liczba=3"
++```
++
++Fragment odpowiedzi:
++
++```json
++{
++  "type": "FeatureCollection",
++  "zapytanie": {"lat": 51.1099, "lon": 17.0326, "osiedle": "Stare Miasto"},
++  "features": [
++    {
++      "type": "Feature",
++      "id": "WRO26H",
++      "geometry": {"type": "Point", "coordinates": [17.03298, 51.11328]},
++      "properties": {
++        "nazwa": "WRO26H",
++        "typ": "paczkomat",
++        "adres": "Uniwersytecka 19, 50-145 Wrocław",
++        "odleglosc_m": 376.8,
++        "w_zasiegu_300m": false
++      }
++    }
++  ]
++}
++```
++
++Inne przykłady:
++
++```bash
++curl "http://127.0.0.1:8000/osiedla?sortuj=pokrycie"
++curl "http://127.0.0.1:8000/statystyki"
++curl "http://127.0.0.1:8000/paczkomaty?typ=paczkomat" -o paczkomaty.geojson
++```
++
++Plik `paczkomaty.geojson` można przeciągnąć prosto do QGIS.
++Więcej szczegółów (jak API liczy statystyki): [docs/API.md](docs/API.md).
++
++## Testy i CI
++
++```bash
++pytest
++```
++
++Testy (44) są w katalogu `tests/`:
++
++- `test_baza.py` – odczyt bazy SpatiaLite i poprawność geometrii,
++- `test_analiza.py` – zapytania przestrzenne i zgodność wyników z analizą QGIS
++  (`statystyki_osiedla.csv`),
++- `test_api.py` – wszystkie endpointy API, w tym błędne zapytania (kody 404 i 422).
++
++**GitHub Actions** (`.github/workflows/testy.yml`) uruchamia się przy każdym
++pushu do `main` i przy każdym pull requeście:
++
++1. instaluje zależności i uruchamia `pytest`,
++2. buduje obraz Dockera, uruchamia w nim testy i sprawdza, czy API odpowiada
++   na `/zdrowie`.
++
++Wynik widać w zakładce **Actions** na GitHubie i w znaczku na górze tego pliku.
++
++## Analiza dostępności w QGIS (strefy 300 m)
++
++Celem analizy było sprawdzenie, które osiedla Wrocławia nie mają paczkomatu InPost
++w zasięgu 300 m dojścia.
++
++### Dane analizy
++
++| Plik | Opis |
++|---|---|
++| `paczkomaty.sqlite` | baza SpatiaLite (EPSG:2180): warstwy osiedla (48 osiedli) i paczkomaty (655 punktów InPost) |
++| `paczkomaty_projekt.qgz` | projekt QGIS z wszystkimi warstwami i trzema wydrukami map |
++| `bufor_300m.gpkg` | strefa 300 m wokół paczkomatów (bufory scalone) |
++| `strefa_300m_miasto.gpkg` | ta sama strefa przycięta do granic miasta (do prezentacji na mapie) |
++| `osiedla_statystyki.gpkg` | osiedla z liczbą paczkomatów |
++| `osiedla_pokrycie.gpkg` | osiedla z liczbą paczkomatów i % powierzchni w zasięgu 300 m |
++| `poza_zasiegiem.gpkg` | obszary osiedli bez paczkomatu w promieniu 300 m |
++| `statystyki_osiedla.csv` | tabela wyników dla 48 osiedli (UTF-8) |
++
++Aby otworzyć analizę: pobierz repozytorium i otwórz `paczkomaty_projekt.qgz`
++w QGIS (ścieżki do warstw są względne).
++
++### Metoda
++
++1. Wczytanie warstw osiedla i paczkomaty z bazy SpatiaLite (układ PUWG 1992,
++   EPSG:2180, jednostki w metrach).
++2. Filtr `"typ" = 'paczkomat'`: analizą objęto 589 paczkomatów, bez 66 PaczkoPunktów
++   (punkty `POP-` w sklepach).
++3. Bufor 300 m wokół każdego paczkomatu, z agregacją (scaleniem) nakładających się stref.
++4. Policz punkty w poligonie: liczba paczkomatów w każdym osiedlu (`NUMPOINTS`).
++5. Analiza nakładania się: powierzchnia (`bufor_300m_area`, m²) i odsetek powierzchni
++   osiedla w zasięgu 300 m (`bufor_300m_pc`, %).
++6. Różnica: osiedla minus strefa 300 m, czyli obszary poza zasięgiem.
++7. Mapa ciepła (promień 500 m) do pokazania zagęszczenia paczkomatów.
++
++3 paczkomaty leżą tuż za granicą miasta. Pozostawiono je w analizie, bo obsługują
++mieszkańców osiedli przygranicznych (wpływ na wynik: 30,34% zamiast 30,33%).
++
++API liczy statystyki tą samą metodą, a testy sprawdzają, że wyniki zgadzają się
++z tabelą z QGIS.
++
++### Mapy
++
++**Pokrycie osiedli strefą 300 m**
++
++![Pokrycie osiedli](mapa1_pokrycie.png)
++
++**Zagęszczenie paczkomatów**
++
++![Zagęszczenie paczkomatów](mapa2_zageszcznie.png)
++
++**Obszary bez paczkomatu w zasięgu 300 m**
++
++![Obszary poza zasięgiem](mapa3_bez_paczkomatu_300m.png)
++
++## Wyniki
++
++- Strefa 300 m obejmuje **30,3%** powierzchni Wrocławia (292,5 km²).
++- **Bieńkowice** to jedyne osiedle bez żadnego paczkomatu w zasięgu 300 m (0%).
++- Pokrycie poniżej 10% mają też: Świniary (3,1%), Osobowice - Rędzin (5,7%),
++  Zacisze - Zalesie - Szczytniki (8,2%), Jerzmanowo - Jarnołtów - Strachowice - Osiniec (8,5%).
++- Najlepiej obsłużone są osiedla centralne: Powstańców Śląskich (96,1%), Huby (91,5%),
++  Przedmieście Świdnickie (90,7%), Nadodrze (86,7%).
++- Największe zagęszczenie: Huby (9,7 paczkomatu/km²), Plac Grunwaldzki (9,0/km²),
++  Powstańców Śląskich (8,4/km²).
++
++| Pokrycie | Liczba osiedli |
++|---|---|
++| bardzo słabe (< 25%) | 12 |
++| słabe (25–50%) | 20 |
++| średnie (50–75%) | 8 |
++| dobre (> 75%) | 8 |
++
++Pełna tabela: [statystyki_osiedla.csv](statystyki_osiedla.csv)
++(albo przez API: `GET /osiedla?sortuj=pokrycie`).
++
++## Ograniczenia
++
++- Bufor liczony jest w linii prostej. Rzeczywista droga piesza (ulice, rzeki, tory)
++  jest dłuższa, więc faktyczny zasięg jest mniejszy. Dokładniejszym podejściem byłyby
++  izochrony po sieci drogowej (np. wtyczka ORS Tools / QNEAT3).
++- Odsetek liczony jest od całej powierzchni osiedla, także lasów, pól i terenów
++  niezabudowanych. Dlatego osiedla peryferyjne (Leśnica, Osobowice, Świniary)
++  wypadają gorzej, niż wynikałoby to z liczby mieszkańców bez dostępu.
++- Wyniki zależą od kompletności danych pobranych z API InPost.
+diff --git a/docker-compose.yml b/docker-compose.yml
+new file mode 100644
+index 0000000..b5f1c1f
+--- /dev/null
++++ b/docker-compose.yml
+@@ -0,0 +1,13 @@
++# Uruchomienie API jednym poleceniem:  docker compose up --build
++# Testy w kontenerze:                   docker compose run --rm api pytest
++services:
++  api:
++    build: .
++    image: paczkomaty-api
++    container_name: paczkomaty-api
++    ports:
++      - "8000:8000"
++    environment:
++      # Ścieżka do bazy wewnątrz kontenera (domyślna wartość z config.py).
++      PACZKOMATY_DB: /app/paczkomaty.sqlite
++    restart: unless-stopped
+diff --git a/docs/API.md b/docs/API.md
+index 86e7e23..e28c399 100644
+--- a/docs/API.md
++++ b/docs/API.md
+@@ -61,5 +61,7 @@ Plik `paczkomaty.geojson` można przeciągnąć prosto do QGIS.
+ pytest
+ ```
+ 
+-Testy (32) są w katalogu `tests/`: odczyt bazy, zapytania przestrzenne, zgodność z QGIS
++Testy (44) są w katalogu `tests/`: odczyt bazy, zapytania przestrzenne, zgodność z QGIS
+ i wszystkie endpointy.
++
++W Dockerze: `docker compose run --rm api pytest`. Uruchomienie API w Dockerze opisuje [README](../README.md#uruchomienie-w-dockerze).
+diff --git a/tests/test_api.py b/tests/test_api.py
+index 4e66183..e4a435f 100644
+--- a/tests/test_api.py
++++ b/tests/test_api.py
+@@ -1,5 +1,7 @@
+ """Testy endpointów FastAPI."""
+ 
++import pytest
++
+ RYNEK = {"lat": 51.1099, "lon": 17.0326}
+ 
+ 
+@@ -82,3 +84,68 @@ def test_podsumowanie(klient):
+     dane = klient.get("/statystyki").json()
+     assert dane["pokrycie_300m_proc"] == 30.34
+     assert dane["liczba_paczkomatow"] == 589
++
++
++# --- testy dodane w części 4 (DevOps) ------------------------------------
++
++
++def test_strona_glowna_wymienia_endpointy(klient):
++    dane = klient.get("/").json()
++    assert dane["dokumentacja"] == "/docs"
++    assert "/najblizszy" in dane["endpointy"]
++
++
++def test_dokumentacja_swagger_dostepna(klient):
++    assert klient.get("/docs").status_code == 200
++    schemat = klient.get("/openapi.json").json()
++    assert "/najblizszy" in schemat["paths"]
++
++
++def test_punkty_pop(klient):
++    dane = klient.get("/paczkomaty", params={"typ": "punkt"}).json()
++    assert dane["liczba"] == 66
++    assert all(f["properties"]["typ"] == "punkt" for f in dane["features"])
++
++
++def test_nieznany_typ_punktu_422(klient):
++    assert klient.get("/paczkomaty", params={"typ": "skrytka"}).status_code == 422
++
++
++@pytest.mark.parametrize(
++    ("sortuj", "pole", "malejaco"),
++    [
++        ("pokrycie", "pokrycie_300m_proc", True),
++        ("liczba", "liczba_paczkomatow", True),
++        ("gestosc", "gestosc_na_km2", True),
++    ],
++)
++def test_sortowanie_osiedli(klient, sortuj, pole, malejaco):
++    dane = klient.get("/osiedla", params={"sortuj": sortuj}).json()
++    wartosci = [o[pole] for o in dane]
++    assert wartosci == sorted(wartosci, reverse=malejaco)
++
++
++def test_nieznane_sortowanie_422(klient):
++    assert klient.get("/osiedla", params={"sortuj": "wzrost"}).status_code == 422
++
++
++def test_najblizszy_bez_wspolrzednych_422(klient):
++    assert klient.get("/najblizszy").status_code == 422
++
++
++def test_najblizszy_poza_wroclawiem(klient):
++    # Poznań: punkt w Polsce, ale poza osiedlami Wrocławia.
++    dane = klient.get("/najblizszy", params={"lat": 52.4064, "lon": 16.9252}).json()
++    assert dane["zapytanie"]["osiedle"] is None
++    assert dane["features"][0]["properties"]["w_zasiegu_300m"] is False
++
++
++def test_w_zasiegu_300m_zgodne_z_odlegloscia(klient):
++    dane = klient.get("/najblizszy", params={**RYNEK, "liczba": 20}).json()
++    for f in dane["features"]:
++        wlasciwosci = f["properties"]
++        assert wlasciwosci["w_zasiegu_300m"] == (wlasciwosci["odleglosc_m"] <= 300)
++
++
++def test_osiedle_wielkosc_liter_bez_znaczenia(klient):
++    assert klient.get("/osiedla/HUBY").json()["nazwa"] == "Huby"
+-- 
+2.43.0
+
